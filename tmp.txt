@@ -1,0 +1,1514 @@
+26-    <header class="navbar">
+27-      <div class="container nav-container">
+28-        <a href="index.html" class="logo">
+29:          <svg
+30-            xmlns="http://www.w3.org/2000/svg"
+31-            width="24"
+32-            height="24"
+33-            viewBox="0 0 24 24"
+34-            fill="none"
+35-            class="logo-icon"
+36-          >
+37-            <path
+38-              d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+39-              stroke="#2563EB"
+--
+68-              class="nav-dropdown-toggle"
+69-              style="text-decoration: none; font-weight: 600"
+70-              >Industries
+71:              <svg
+72-                xmlns="http://www.w3.org/2000/svg"
+73-                width="14"
+74-                height="14"
+75-                viewBox="0 0 24 24"
+76-                fill="none"
+77-                stroke="currentColor"
+78-                stroke-width="2"
+79-                stroke-linecap="round"
+80-                stroke-linejoin="round"
+81-              >
+--
+262-            class="hamburger"
+263-            aria-label="Toggle Navigation"
+264-          >
+265:            <svg
+266-              xmlns="http://www.w3.org/2000/svg"
+267-              width="24"
+268-              height="24"
+269-              fill="none"
+270-              stroke="currentColor"
+271-              stroke-width="2"
+272-              stroke-linecap="round"
+273-              stroke-linejoin="round"
+274-            >
+275-              <line x1="3" y1="12" x2="21" y2="12"></line>
+--
+302-          "
+303-        >
+304-          <span style="font-weight: 600">Industries</span>
+305:          <svg
+306-            style="transition: transform 0.2s"
+307-            id="mobile-industries-icon"
+308-            xmlns="http://www.w3.org/2000/svg"
+309-            width="20"
+310-            height="20"
+311-            fill="none"
+312-            stroke="currentColor"
+313-            stroke-width="2"
+314-            stroke-linecap="round"
+315-            stroke-linejoin="round"
+--
+519-          <div
+520-            class="built-for flex align-center gap-2 animate-on-scroll delay-400"
+521-          >
+522:            <svg
+523-              style="color: var(--primary)"
+524-              xmlns="http://www.w3.org/2000/svg"
+525-              width="16"
+526-              height="16"
+527-              fill="none"
+528-              stroke="currentColor"
+529-              stroke-width="2"
+530-              stroke-linecap="round"
+531-              stroke-linejoin="round"
+532-            >
+--
+561-                  flex-shrink: 0;
+562-                "
+563-              >
+564:                <svg
+565-                  xmlns="http://www.w3.org/2000/svg"
+566-                  width="20"
+567-                  height="20"
+568-                  viewBox="0 0 24 24"
+569-                  fill="none"
+570-                  stroke="#475569"
+571-                  stroke-width="2"
+572-                  stroke-linecap="round"
+573-                  stroke-linejoin="round"
+574-                >
+--
+707-                          gap: 0.5rem;
+708-                        "
+709-                      >
+710:                        <svg
+711-                          xmlns="http://www.w3.org/2000/svg"
+712-                          width="14"
+713-                          height="14"
+714-                          viewBox="0 0 24 24"
+715-                          fill="none"
+716-                          stroke="#2563eb"
+717-                          stroke-width="2"
+718-                          stroke-linecap="round"
+719-                          stroke-linejoin="round"
+720-                        >
+--
+780-                          "
+781-                        >
+782-                          Route (Monday)
+783:                          <svg
+784-                            xmlns="http://www.w3.org/2000/svg"
+785-                            width="12"
+786-                            height="12"
+787-                            viewBox="0 0 24 24"
+788-                            fill="none"
+789-                            stroke="#64748b"
+790-                            stroke-width="2"
+791-                            stroke-linecap="round"
+792-                            stroke-linejoin="round"
+793-                          >
+--
+1098-                          margin-bottom: 0.75rem;
+1099-                        "
+1100-                      >
+1101:                        <svg
+1102-                          xmlns="http://www.w3.org/2000/svg"
+1103-                          width="12"
+1104-                          height="12"
+1105-                          viewBox="0 0 24 24"
+1106-                          fill="none"
+1107-                          stroke="currentColor"
+1108-                          stroke-width="2"
+1109-                          stroke-linecap="round"
+1110-                          stroke-linejoin="round"
+1111-                          style="margin-top: 1px"
+--
+1207-                            gap: 0.3rem;
+1208-                          "
+1209-                        >
+1210:                          <svg
+1211-                            xmlns="http://www.w3.org/2000/svg"
+1212-                            width="12"
+1213-                            height="12"
+1214-                            viewBox="0 0 24 24"
+1215-                            fill="none"
+1216-                            stroke="currentColor"
+1217-                            stroke-width="2"
+1218-                            stroke-linecap="round"
+1219-                            stroke-linejoin="round"
+1220-                          >
+--
+1541-                        >
+1542-                          $220
+1543-                        </div>
+1544:                        <svg
+1545-                          xmlns="http://www.w3.org/2000/svg"
+1546-                          width="14"
+1547-                          height="14"
+1548-                          viewBox="0 0 24 24"
+1549-                          fill="none"
+1550-                          stroke="#eab308"
+1551-                          stroke-width="2"
+1552-                          stroke-linecap="round"
+1553-                          stroke-linejoin="round"
+1554-                          style="display: inline-block; margin-top: 4px"
+--
+1817-                    gap: 0.2rem;
+1818-                  "
+1819-                >
+1820:                  <svg
+1821-                    xmlns="http://www.w3.org/2000/svg"
+1822-                    width="18"
+1823-                    height="18"
+1824-                    viewBox="0 0 24 24"
+1825-                    fill="none"
+1826-                    stroke="currentColor"
+1827-                    stroke-width="2"
+1828-                    stroke-linecap="round"
+1829-                    stroke-linejoin="round"
+1830-                  >
+--
+1844-                    gap: 0.2rem;
+1845-                  "
+1846-                >
+1847:                  <svg
+1848-                    xmlns="http://www.w3.org/2000/svg"
+1849-                    width="18"
+1850-                    height="18"
+1851-                    viewBox="0 0 24 24"
+1852-                    fill="none"
+1853-                    stroke="currentColor"
+1854-                    stroke-width="2"
+1855-                    stroke-linecap="round"
+1856-                    stroke-linejoin="round"
+1857-                  >
+--
+1883-                    transform: translateY(-15px);
+1884-                  "
+1885-                >
+1886:                  <svg
+1887-                    xmlns="http://www.w3.org/2000/svg"
+1888-                    width="24"
+1889-                    height="24"
+1890-                    viewBox="0 0 24 24"
+1891-                    fill="none"
+1892-                    stroke="currentColor"
+1893-                    stroke-width="2"
+1894-                    stroke-linecap="round"
+1895-                    stroke-linejoin="round"
+1896-                  >
+--
+1907-                    gap: 0.2rem;
+1908-                  "
+1909-                >
+1910:                  <svg
+1911-                    xmlns="http://www.w3.org/2000/svg"
+1912-                    width="18"
+1913-                    height="18"
+1914-                    viewBox="0 0 24 24"
+1915-                    fill="none"
+1916-                    stroke="currentColor"
+1917-                    stroke-width="2"
+1918-                    stroke-linecap="round"
+1919-                    stroke-linejoin="round"
+1920-                  >
+--
+1936-                    gap: 0.2rem;
+1937-                  "
+1938-                >
+1939:                  <svg
+1940-                    xmlns="http://www.w3.org/2000/svg"
+1941-                    width="18"
+1942-                    height="18"
+1943-                    viewBox="0 0 24 24"
+1944-                    fill="none"
+1945-                    stroke="currentColor"
+1946-                    stroke-width="2"
+1947-                    stroke-linecap="round"
+1948-                    stroke-linejoin="round"
+1949-                  >
+--
+1986-              text-align: center;
+1987-            "
+1988-          >
+1989:            <svg
+1990-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+1991-              xmlns="http://www.w3.org/2000/svg"
+1992-              width="24"
+1993-              height="24"
+1994-              fill="none"
+1995-              stroke="currentColor"
+1996-              stroke-width="2"
+1997-              stroke-linecap="round"
+1998-              stroke-linejoin="round"
+1999-            >
+--
+2017-              text-align: center;
+2018-            "
+2019-          >
+2020:            <svg
+2021-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2022-              xmlns="http://www.w3.org/2000/svg"
+2023-              width="24"
+2024-              height="24"
+2025-              fill="none"
+2026-              stroke="currentColor"
+2027-              stroke-width="2"
+2028-              stroke-linecap="round"
+2029-              stroke-linejoin="round"
+2030-            >
+--
+2048-              text-align: center;
+2049-            "
+2050-          >
+2051:            <svg
+2052-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2053-              xmlns="http://www.w3.org/2000/svg"
+2054-              width="24"
+2055-              height="24"
+2056-              fill="none"
+2057-              stroke="currentColor"
+2058-              stroke-width="2"
+2059-              stroke-linecap="round"
+2060-              stroke-linejoin="round"
+2061-            >
+--
+2079-              text-align: center;
+2080-            "
+2081-          >
+2082:            <svg
+2083-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2084-              xmlns="http://www.w3.org/2000/svg"
+2085-              width="24"
+2086-              height="24"
+2087-              fill="none"
+2088-              stroke="currentColor"
+2089-              stroke-width="2"
+2090-              stroke-linecap="round"
+2091-              stroke-linejoin="round"
+2092-            >
+--
+2110-              text-align: center;
+2111-            "
+2112-          >
+2113:            <svg
+2114-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2115-              xmlns="http://www.w3.org/2000/svg"
+2116-              width="24"
+2117-              height="24"
+2118-              fill="none"
+2119-              stroke="currentColor"
+2120-              stroke-width="2"
+2121-              stroke-linecap="round"
+2122-              stroke-linejoin="round"
+2123-            >
+--
+2141-              text-align: center;
+2142-            "
+2143-          >
+2144:            <svg
+2145-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2146-              xmlns="http://www.w3.org/2000/svg"
+2147-              width="24"
+2148-              height="24"
+2149-              fill="none"
+2150-              stroke="currentColor"
+2151-              stroke-width="2"
+2152-              stroke-linecap="round"
+2153-              stroke-linejoin="round"
+2154-            >
+--
+2172-              text-align: center;
+2173-            "
+2174-          >
+2175:            <svg
+2176-              style="margin: 0 auto 0.5rem; color: var(--primary)"
+2177-              xmlns="http://www.w3.org/2000/svg"
+2178-              width="24"
+2179-              height="24"
+2180-              fill="none"
+2181-              stroke="currentColor"
+2182-              stroke-width="2"
+2183-              stroke-linecap="round"
+2184-              stroke-linejoin="round"
+2185-            >
+--
+2496-                  padding-bottom: 0.5rem;
+2497-                "
+2498-              >
+2499:                <svg
+2500-                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+2501-                  xmlns="http://www.w3.org/2000/svg"
+2502-                  width="20"
+2503-                  height="20"
+2504-                  fill="none"
+2505-                  stroke="currentColor"
+2506-                  stroke-width="2"
+2507-                  stroke-linecap="round"
+2508-                  stroke-linejoin="round"
+2509-                >
+--
+2525-                  padding-bottom: 0.5rem;
+2526-                "
+2527-              >
+2528:                <svg
+2529-                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+2530-                  xmlns="http://www.w3.org/2000/svg"
+2531-                  width="20"
+2532-                  height="20"
+2533-                  fill="none"
+2534-                  stroke="currentColor"
+2535-                  stroke-width="2"
+2536-                  stroke-linecap="round"
+2537-                  stroke-linejoin="round"
+2538-                >
+--
+2554-                  padding-bottom: 0.5rem;
+2555-                "
+2556-              >
+2557:                <svg
+2558-                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+2559-                  xmlns="http://www.w3.org/2000/svg"
+2560-                  width="20"
+2561-                  height="20"
+2562-                  fill="none"
+2563-                  stroke="currentColor"
+2564-                  stroke-width="2"
+2565-                  stroke-linecap="round"
+2566-                  stroke-linejoin="round"
+2567-                >
+--
+2583-                  padding-bottom: 0.5rem;
+2584-                "
+2585-              >
+2586:                <svg
+2587-                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+2588-                  xmlns="http://www.w3.org/2000/svg"
+2589-                  width="20"
+2590-                  height="20"
+2591-                  fill="none"
+2592-                  stroke="currentColor"
+2593-                  stroke-width="2"
+2594-                  stroke-linecap="round"
+2595-                  stroke-linejoin="round"
+2596-                >
+--
+2612-                  padding-bottom: 0.5rem;
+2613-                "
+2614-              >
+2615:                <svg
+2616-                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+2617-                  xmlns="http://www.w3.org/2000/svg"
+2618-                  width="20"
+2619-                  height="20"
+2620-                  fill="none"
+2621-                  stroke="currentColor"
+2622-                  stroke-width="2"
+2623-                  stroke-linecap="round"
+2624-                  stroke-linejoin="round"
+2625-                >
+--
+2661-            <h2
+2662-              style="font-size: 2.5rem; margin-bottom: 0.5rem; line-height: 1.2"
+2663-            >
+2664:              <svg
+2665-                xmlns="http://www.w3.org/2000/svg"
+2666-                width="32"
+2667-                height="32"
+2668-                viewBox="0 0 24 24"
+2669-                fill="currentColor"
+2670-                class="text-primary"
+2671-                style="
+2672-                  display: inline-block;
+2673-                  vertical-align: middle;
+2674-                  margin-right: 0.5rem;
+--
+2707-            "
+2708-          >
+2709-            <h4 style="justify-content: flex-start">
+2710:              <svg
+2711-                xmlns="http://www.w3.org/2000/svg"
+2712-                width="14"
+2713-                height="14"
+2714-                viewBox="0 0 24 24"
+2715-                fill="none"
+2716-                stroke="currentColor"
+2717-                stroke-width="2"
+2718-                stroke-linecap="round"
+2719-                stroke-linejoin="round"
+2720-              >
+--
+2788-                  border: 1px dashed var(--gray-light);
+2789-                "
+2790-              >
+2791:                <svg
+2792-                  xmlns="http://www.w3.org/2000/svg"
+2793-                  width="12"
+2794-                  height="12"
+2795-                  viewBox="0 0 24 24"
+2796-                  fill="none"
+2797-                  stroke="currentColor"
+2798-                  stroke-width="2"
+2799-                  stroke-linecap="round"
+2800-                  stroke-linejoin="round"
+2801-                >
+--
+2810-
+2811-              <div class="plan-limits">
+2812-                <div class="limit-item">
+2813:                  <svg
+2814-                    xmlns="http://www.w3.org/2000/svg"
+2815-                    width="16"
+2816-                    height="16"
+2817-                    viewBox="0 0 24 24"
+2818-                    fill="none"
+2819-                    stroke="var(--primary)"
+2820-                    stroke-width="2"
+2821-                    stroke-linecap="round"
+2822-                    stroke-linejoin="round"
+2823-                  >
+--
+2827-                  1 user
+2828-                </div>
+2829-                <div class="limit-item">
+2830:                  <svg
+2831-                    xmlns="http://www.w3.org/2000/svg"
+2832-                    width="16"
+2833-                    height="16"
+2834-                    viewBox="0 0 24 24"
+2835-                    fill="none"
+2836-                    stroke="var(--primary)"
+2837-                    stroke-width="2"
+2838-                    stroke-linecap="round"
+2839-                    stroke-linejoin="round"
+2840-                  >
+--
+2846-                  50 customers
+2847-                </div>
+2848-                <div class="limit-item">
+2849:                  <svg
+2850-                    xmlns="http://www.w3.org/2000/svg"
+2851-                    width="16"
+2852-                    height="16"
+2853-                    viewBox="0 0 24 24"
+2854-                    fill="none"
+2855-                    stroke="var(--primary)"
+2856-                    stroke-width="2"
+2857-                    stroke-linecap="round"
+2858-                    stroke-linejoin="round"
+2859-                  >
+--
+2879-
+2880-              <div class="plan-footer-boxes">
+2881-                <div class="plan-footer-box text-gray">
+2882:                  <svg
+2883-                    xmlns="http://www.w3.org/2000/svg"
+2884-                    width="16"
+2885-                    height="16"
+2886-                    viewBox="0 0 24 24"
+2887-                    fill="none"
+2888-                    stroke="currentColor"
+2889-                    stroke-width="2"
+2890-                    stroke-linecap="round"
+2891-                    stroke-linejoin="round"
+2892-                  >
+--
+2930-              </div>
+2931-
+2932-              <div class="ai-badge">
+2933:                <svg
+2934-                  xmlns="http://www.w3.org/2000/svg"
+2935-                  width="12"
+2936-                  height="12"
+2937-                  viewBox="0 0 24 24"
+2938-                  fill="none"
+2939-                  stroke="currentColor"
+2940-                  stroke-width="2"
+2941-                  stroke-linecap="round"
+2942-                  stroke-linejoin="round"
+2943-                >
+--
+2952-
+2953-              <div class="plan-limits">
+2954-                <div class="limit-item">
+2955:                  <svg
+2956-                    xmlns="http://www.w3.org/2000/svg"
+2957-                    width="16"
+2958-                    height="16"
+2959-                    viewBox="0 0 24 24"
+2960-                    fill="none"
+2961-                    stroke="var(--primary)"
+2962-                    stroke-width="2"
+2963-                    stroke-linecap="round"
+2964-                    stroke-linejoin="round"
+2965-                  >
+--
+2977-                  >
+2978-                </div>
+2979-                <div class="limit-item">
+2980:                  <svg
+2981-                    xmlns="http://www.w3.org/2000/svg"
+2982-                    width="16"
+2983-                    height="16"
+2984-                    viewBox="0 0 24 24"
+2985-                    fill="none"
+2986-                    stroke="var(--primary)"
+2987-                    stroke-width="2"
+2988-                    stroke-linecap="round"
+2989-                    stroke-linejoin="round"
+2990-                  >
+--
+2996-                  Unlimited customers
+2997-                </div>
+2998-                <div class="limit-item">
+2999:                  <svg
+3000-                    xmlns="http://www.w3.org/2000/svg"
+3001-                    width="16"
+3002-                    height="16"
+3003-                    viewBox="0 0 24 24"
+3004-                    fill="none"
+3005-                    stroke="var(--primary)"
+3006-                    stroke-width="2"
+3007-                    stroke-linecap="round"
+3008-                    stroke-linejoin="round"
+3009-                  >
+--
+3043-                  class="plan-footer-box text-primary"
+3044-                  style="border-color: #bfdbfe; background: #eff6ff"
+3045-                >
+3046:                  <svg
+3047-                    xmlns="http://www.w3.org/2000/svg"
+3048-                    width="16"
+3049-                    height="16"
+3050-                    viewBox="0 0 24 24"
+3051-                    fill="none"
+3052-                    stroke="currentColor"
+3053-                    stroke-width="2"
+3054-                    stroke-linecap="round"
+3055-                    stroke-linejoin="round"
+3056-                  >
+--
+3068-                  class="plan-footer-box text-primary"
+3069-                  style="border-color: #bfdbfe; background: #eff6ff"
+3070-                >
+3071:                  <svg
+3072-                    xmlns="http://www.w3.org/2000/svg"
+3073-                    width="16"
+3074-                    height="16"
+3075-                    viewBox="0 0 24 24"
+3076-                    fill="none"
+3077-                    stroke="currentColor"
+3078-                    stroke-width="2"
+3079-                    stroke-linecap="round"
+3080-                    stroke-linejoin="round"
+3081-                  >
+--
+3094-                  class="plan-footer-box text-primary"
+3095-                  style="border-color: #bfdbfe; background: #eff6ff"
+3096-                >
+3097:                  <svg
+3098-                    xmlns="http://www.w3.org/2000/svg"
+3099-                    width="16"
+3100-                    height="16"
+3101-                    viewBox="0 0 24 24"
+3102-                    fill="none"
+3103-                    stroke="currentColor"
+3104-                    stroke-width="2"
+3105-                    stroke-linecap="round"
+3106-                    stroke-linejoin="round"
+3107-                  >
+--
+3145-              </div>
+3146-
+3147-              <div class="ai-badge pro">
+3148:                <svg
+3149-                  xmlns="http://www.w3.org/2000/svg"
+3150-                  width="12"
+3151-                  height="12"
+3152-                  viewBox="0 0 24 24"
+3153-                  fill="none"
+3154-                  stroke="currentColor"
+3155-                  stroke-width="2"
+3156-                  stroke-linecap="round"
+3157-                  stroke-linejoin="round"
+3158-                >
+--
+3167-
+3168-              <div class="plan-limits" style="border-color: #d1fae5">
+3169-                <div class="limit-item">
+3170:                  <svg
+3171-                    xmlns="http://www.w3.org/2000/svg"
+3172-                    width="16"
+3173-                    height="16"
+3174-                    viewBox="0 0 24 24"
+3175-                    fill="none"
+3176-                    stroke="#059669"
+3177-                    stroke-width="2"
+3178-                    stroke-linecap="round"
+3179-                    stroke-linejoin="round"
+3180-                  >
+--
+3192-                  >
+3193-                </div>
+3194-                <div class="limit-item">
+3195:                  <svg
+3196-                    xmlns="http://www.w3.org/2000/svg"
+3197-                    width="16"
+3198-                    height="16"
+3199-                    viewBox="0 0 24 24"
+3200-                    fill="none"
+3201-                    stroke="#059669"
+3202-                    stroke-width="2"
+3203-                    stroke-linecap="round"
+3204-                    stroke-linejoin="round"
+3205-                  >
+--
+3211-                  Unlimited customers
+3212-                </div>
+3213-                <div class="limit-item">
+3214:                  <svg
+3215-                    xmlns="http://www.w3.org/2000/svg"
+3216-                    width="16"
+3217-                    height="16"
+3218-                    viewBox="0 0 24 24"
+3219-                    fill="none"
+3220-                    stroke="#059669"
+3221-                    stroke-width="2"
+3222-                    stroke-linecap="round"
+3223-                    stroke-linejoin="round"
+3224-                  >
+--
+3262-                    color: #059669;
+3263-                  "
+3264-                >
+3265:                  <svg
+3266-                    xmlns="http://www.w3.org/2000/svg"
+3267-                    width="16"
+3268-                    height="16"
+3269-                    viewBox="0 0 24 24"
+3270-                    fill="none"
+3271-                    stroke="currentColor"
+3272-                    stroke-width="2"
+3273-                    stroke-linecap="round"
+3274-                    stroke-linejoin="round"
+3275-                  >
+--
+3291-                    color: #059669;
+3292-                  "
+3293-                >
+3294:                  <svg
+3295-                    xmlns="http://www.w3.org/2000/svg"
+3296-                    width="16"
+3297-                    height="16"
+3298-                    viewBox="0 0 24 24"
+3299-                    fill="none"
+3300-                    stroke="currentColor"
+3301-                    stroke-width="2"
+3302-                    stroke-linecap="round"
+3303-                    stroke-linejoin="round"
+3304-                  >
+--
+3321-                    color: #059669;
+3322-                  "
+3323-                >
+3324:                  <svg
+3325-                    xmlns="http://www.w3.org/2000/svg"
+3326-                    width="16"
+3327-                    height="16"
+3328-                    viewBox="0 0 24 24"
+3329-                    fill="none"
+3330-                    stroke="currentColor"
+3331-                    stroke-width="2"
+3332-                    stroke-linecap="round"
+3333-                    stroke-linejoin="round"
+3334-                  >
+--
+3377-              </div>
+3378-
+3379-              <div class="ai-badge pro-plus">
+3380:                <svg
+3381-                  xmlns="http://www.w3.org/2000/svg"
+3382-                  width="12"
+3383-                  height="12"
+3384-                  viewBox="0 0 24 24"
+3385-                  fill="none"
+3386-                  stroke="currentColor"
+3387-                  stroke-width="2"
+3388-                  stroke-linecap="round"
+3389-                  stroke-linejoin="round"
+3390-                >
+--
+3399-
+3400-              <div class="plan-limits" style="border-color: #e0e7ff">
+3401-                <div class="limit-item">
+3402:                  <svg
+3403-                    xmlns="http://www.w3.org/2000/svg"
+3404-                    width="16"
+3405-                    height="16"
+3406-                    viewBox="0 0 24 24"
+3407-                    fill="none"
+3408-                    stroke="#6366f1"
+3409-                    stroke-width="2"
+3410-                    stroke-linecap="round"
+3411-                    stroke-linejoin="round"
+3412-                  >
+--
+3424-                  >
+3425-                </div>
+3426-                <div class="limit-item">
+3427:                  <svg
+3428-                    xmlns="http://www.w3.org/2000/svg"
+3429-                    width="16"
+3430-                    height="16"
+3431-                    viewBox="0 0 24 24"
+3432-                    fill="none"
+3433-                    stroke="#6366f1"
+3434-                    stroke-width="2"
+3435-                    stroke-linecap="round"
+3436-                    stroke-linejoin="round"
+3437-                  >
+--
+3443-                  Unlimited customers
+3444-                </div>
+3445-                <div class="limit-item">
+3446:                  <svg
+3447-                    xmlns="http://www.w3.org/2000/svg"
+3448-                    width="16"
+3449-                    height="16"
+3450-                    viewBox="0 0 24 24"
+3451-                    fill="none"
+3452-                    stroke="#6366f1"
+3453-                    stroke-width="2"
+3454-                    stroke-linecap="round"
+3455-                    stroke-linejoin="round"
+3456-                  >
+--
+3480-              <ul class="plan-features">
+3481-                <li class="pro-plus-feature">
+3482-                  Teams (GPS/time history)
+3483:                  <svg
+3484-                    style="min-width: 14px; opacity: 0.5"
+3485-                    xmlns="http://www.w3.org/2000/svg"
+3486-                    width="14"
+3487-                    height="14"
+3488-                    viewBox="0 0 24 24"
+3489-                    fill="none"
+3490-                    stroke="currentColor"
+3491-                    stroke-width="2"
+3492-                    stroke-linecap="round"
+3493-                    stroke-linejoin="round"
+--
+3501-
+3502-                <li class="pro-plus-feature">
+3503-                  Equipment tracking
+3504:                  <svg
+3505-                    style="min-width: 14px; opacity: 0.5"
+3506-                    xmlns="http://www.w3.org/2000/svg"
+3507-                    width="14"
+3508-                    height="14"
+3509-                    viewBox="0 0 24 24"
+3510-                    fill="none"
+3511-                    stroke="currentColor"
+3512-                    stroke-width="2"
+3513-                    stroke-linecap="round"
+3514-                    stroke-linejoin="round"
+--
+3543-                    color: #6366f1;
+3544-                  "
+3545-                >
+3546:                  <svg
+3547-                    xmlns="http://www.w3.org/2000/svg"
+3548-                    width="16"
+3549-                    height="16"
+3550-                    viewBox="0 0 24 24"
+3551-                    fill="none"
+3552-                    stroke="currentColor"
+3553-                    stroke-width="2"
+3554-                    stroke-linecap="round"
+3555-                    stroke-linejoin="round"
+3556-                  >
+--
+3572-                    color: #6366f1;
+3573-                  "
+3574-                >
+3575:                  <svg
+3576-                    xmlns="http://www.w3.org/2000/svg"
+3577-                    width="16"
+3578-                    height="16"
+3579-                    viewBox="0 0 24 24"
+3580-                    fill="none"
+3581-                    stroke="currentColor"
+3582-                    stroke-width="2"
+3583-                    stroke-linecap="round"
+3584-                    stroke-linejoin="round"
+3585-                  >
+--
+3602-                    color: #6366f1;
+3603-                  "
+3604-                >
+3605:                  <svg
+3606-                    xmlns="http://www.w3.org/2000/svg"
+3607-                    width="16"
+3608-                    height="16"
+3609-                    viewBox="0 0 24 24"
+3610-                    fill="none"
+3611-                    stroke="currentColor"
+3612-                    stroke-width="2"
+3613-                    stroke-linecap="round"
+3614-                    stroke-linejoin="round"
+3615-                  >
+--
+3636-
+3637-          <!-- 5. AI DISPATCHER -->
+3638-          <div class="pricing-card dark-plan">
+3639:            <svg
+3640-              style="margin: 0 auto 1rem; display: block; color: #a1a1aa"
+3641-              xmlns="http://www.w3.org/2000/svg"
+3642-              width="48"
+3643-              height="48"
+3644-              viewBox="0 0 24 24"
+3645-              fill="none"
+3646-              stroke="currentColor"
+3647-              stroke-width="1.5"
+3648-              stroke-linecap="round"
+3649-              stroke-linejoin="round"
+--
+3670-                      gap: 0.25rem;
+3671-                    "
+3672-                  >
+3673:                    <svg
+3674-                      style="opacity: 0.8"
+3675-                      xmlns="http://www.w3.org/2000/svg"
+3676-                      width="14"
+3677-                      height="14"
+3678-                      viewBox="0 0 24 24"
+3679-                      fill="none"
+3680-                      stroke="currentColor"
+3681-                      stroke-width="2"
+3682-                      stroke-linecap="round"
+3683-                      stroke-linejoin="round"
+--
+3712-                      gap: 0.25rem;
+3713-                    "
+3714-                  >
+3715:                    <svg
+3716-                      style="opacity: 0.8"
+3717-                      xmlns="http://www.w3.org/2000/svg"
+3718-                      width="14"
+3719-                      height="14"
+3720-                      viewBox="0 0 24 24"
+3721-                      fill="none"
+3722-                      stroke="currentColor"
+3723-                      stroke-width="2"
+3724-                      stroke-linecap="round"
+3725-                      stroke-linejoin="round"
+--
+3747-                      gap: 0.25rem;
+3748-                    "
+3749-                  >
+3750:                    <svg
+3751-                      style="opacity: 0.8"
+3752-                      xmlns="http://www.w3.org/2000/svg"
+3753-                      width="14"
+3754-                      height="14"
+3755-                      viewBox="0 0 24 24"
+3756-                      fill="none"
+3757-                      stroke="currentColor"
+3758-                      stroke-width="2"
+3759-                      stroke-linecap="round"
+3760-                      stroke-linejoin="round"
+--
+3785-                      gap: 0.25rem;
+3786-                    "
+3787-                  >
+3788:                    <svg
+3789-                      style="opacity: 0.8"
+3790-                      xmlns="http://www.w3.org/2000/svg"
+3791-                      width="14"
+3792-                      height="14"
+3793-                      viewBox="0 0 24 24"
+3794-                      fill="none"
+3795-                      stroke="currentColor"
+3796-                      stroke-width="2"
+3797-                      stroke-linecap="round"
+3798-                      stroke-linejoin="round"
+--
+3839-
+3840-        <div class="card credits-card mt-5">
+3841-          <div class="credits-header flex align-center gap-2 mb-2">
+3842:            <svg
+3843-              xmlns="http://www.w3.org/2000/svg"
+3844-              width="24"
+3845-              height="24"
+3846-              fill="none"
+3847-              stroke="#2563EB"
+3848-              stroke-width="2"
+3849-              stroke-linecap="round"
+3850-              stroke-linejoin="round"
+3851-            >
+3852-              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+--
+4005-              "
+4006-            >
+4007-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4008:                <svg
+4009-                  style="flex-shrink: 0"
+4010-                  viewBox="0 0 24 24"
+4011-                  fill="none"
+4012-                  width="18"
+4013-                  height="18"
+4014-                  stroke="#059669"
+4015-                  stroke-width="2.5"
+4016-                  stroke-linecap="round"
+4017-                  stroke-linejoin="round"
+4018-                >
+--
+4020-                >Calendar jobs
+4021-              </li>
+4022-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4023:                <svg
+4024-                  style="flex-shrink: 0"
+4025-                  viewBox="0 0 24 24"
+4026-                  fill="none"
+4027-                  width="18"
+4028-                  height="18"
+4029-                  stroke="#059669"
+4030-                  stroke-width="2.5"
+4031-                  stroke-linecap="round"
+4032-                  stroke-linejoin="round"
+4033-                >
+--
+4035-                >Unlimited Customers & Services
+4036-              </li>
+4037-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4038:                <svg
+4039-                  style="flex-shrink: 0"
+4040-                  viewBox="0 0 24 24"
+4041-                  fill="none"
+4042-                  width="18"
+4043-                  height="18"
+4044-                  stroke="#059669"
+4045-                  stroke-width="2.5"
+4046-                  stroke-linecap="round"
+4047-                  stroke-linejoin="round"
+4048-                >
+--
+4050-                >Photo proof & Links
+4051-              </li>
+4052-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4053:                <svg
+4054-                  style="flex-shrink: 0"
+4055-                  viewBox="0 0 24 24"
+4056-                  fill="none"
+4057-                  width="18"
+4058-                  height="18"
+4059-                  stroke="#059669"
+4060-                  stroke-width="2.5"
+4061-                  stroke-linecap="round"
+4062-                  stroke-linejoin="round"
+4063-                >
+--
+4065-                >Payment request links
+4066-              </li>
+4067-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4068:                <svg
+4069-                  style="flex-shrink: 0"
+4070-                  viewBox="0 0 24 24"
+4071-                  fill="none"
+4072-                  width="18"
+4073-                  height="18"
+4074-                  stroke="#059669"
+4075-                  stroke-width="2.5"
+4076-                  stroke-linecap="round"
+4077-                  stroke-linejoin="round"
+4078-                >
+--
+4080-                >Google Calendar Visibility
+4081-              </li>
+4082-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4083:                <svg
+4084-                  style="flex-shrink: 0"
+4085-                  viewBox="0 0 24 24"
+4086-                  fill="none"
+4087-                  width="18"
+4088-                  height="18"
+4089-                  stroke="#3b82f6"
+4090-                  stroke-width="2.5"
+4091-                  stroke-linecap="round"
+4092-                  stroke-linejoin="round"
+4093-                >
+--
+4120-              "
+4121-            >
+4122-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4123:                <svg
+4124-                  style="flex-shrink: 0"
+4125-                  viewBox="0 0 24 24"
+4126-                  fill="none"
+4127-                  width="18"
+4128-                  height="18"
+4129-                  stroke="#059669"
+4130-                  stroke-width="2.5"
+4131-                  stroke-linecap="round"
+4132-                  stroke-linejoin="round"
+4133-                >
+--
+4135-                >AI Dispatcher (Simple actions)
+4136-              </li>
+4137-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4138:                <svg
+4139-                  style="flex-shrink: 0"
+4140-                  viewBox="0 0 24 24"
+4141-                  fill="none"
+4142-                  width="18"
+4143-                  height="18"
+4144-                  stroke="#059669"
+4145-                  stroke-width="2.5"
+4146-                  stroke-linecap="round"
+4147-                  stroke-linejoin="round"
+4148-                >
+--
+4150-                >Route jobs
+4151-              </li>
+4152-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4153:                <svg
+4154-                  style="flex-shrink: 0"
+4155-                  viewBox="0 0 24 24"
+4156-                  fill="none"
+4157-                  width="18"
+4158-                  height="18"
+4159-                  stroke="#059669"
+4160-                  stroke-width="2.5"
+4161-                  stroke-linecap="round"
+4162-                  stroke-linejoin="round"
+4163-                >
+--
+4165-                >Appointments
+4166-              </li>
+4167-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4168:                <svg
+4169-                  style="flex-shrink: 0"
+4170-                  viewBox="0 0 24 24"
+4171-                  fill="none"
+4172-                  width="18"
+4173-                  height="18"
+4174-                  stroke="#059669"
+4175-                  stroke-width="2.5"
+4176-                  stroke-linecap="round"
+4177-                  stroke-linejoin="round"
+4178-                >
+--
+4180-                >Work orders
+4181-              </li>
+4182-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4183:                <svg
+4184-                  style="flex-shrink: 0"
+4185-                  viewBox="0 0 24 24"
+4186-                  fill="none"
+4187-                  width="18"
+4188-                  height="18"
+4189-                  stroke="#059669"
+4190-                  stroke-width="2.5"
+4191-                  stroke-linecap="round"
+4192-                  stroke-linejoin="round"
+4193-                >
+--
+4195-                >Checklist jobs
+4196-              </li>
+4197-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4198:                <svg
+4199-                  style="flex-shrink: 0"
+4200-                  viewBox="0 0 24 24"
+4201-                  fill="none"
+4202-                  width="18"
+4203-                  height="18"
+4204-                  stroke="#059669"
+4205-                  stroke-width="2.5"
+4206-                  stroke-linecap="round"
+4207-                  stroke-linejoin="round"
+4208-                >
+--
+4210-                >Projects
+4211-              </li>
+4212-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4213:                <svg
+4214-                  style="flex-shrink: 0"
+4215-                  viewBox="0 0 24 24"
+4216-                  fill="none"
+4217-                  width="18"
+4218-                  height="18"
+4219-                  stroke="#059669"
+4220-                  stroke-width="2.5"
+4221-                  stroke-linecap="round"
+4222-                  stroke-linejoin="round"
+4223-                >
+--
+4225-                >Smart Job Insert
+4226-              </li>
+4227-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4228:                <svg
+4229-                  style="flex-shrink: 0"
+4230-                  viewBox="0 0 24 24"
+4231-                  fill="none"
+4232-                  width="18"
+4233-                  height="18"
+4234-                  stroke="#059669"
+4235-                  stroke-width="2.5"
+4236-                  stroke-linecap="round"
+4237-                  stroke-linejoin="round"
+4238-                >
+--
+4247-                  grid-column: span 2;
+4248-                "
+4249-              >
+4250:                <svg
+4251-                  style="flex-shrink: 0"
+4252-                  viewBox="0 0 24 24"
+4253-                  fill="none"
+4254-                  width="18"
+4255-                  height="18"
+4256-                  stroke="#059669"
+4257-                  stroke-width="2.5"
+4258-                  stroke-linecap="round"
+4259-                  stroke-linejoin="round"
+4260-                >
+--
+4285-              "
+4286-            >
+4287-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4288:                <svg
+4289-                  style="flex-shrink: 0"
+4290-                  viewBox="0 0 24 24"
+4291-                  fill="none"
+4292-                  width="18"
+4293-                  height="18"
+4294-                  stroke="#059669"
+4295-                  stroke-width="2.5"
+4296-                  stroke-linecap="round"
+4297-                  stroke-linejoin="round"
+4298-                >
+--
+4301-                summaries)
+4302-              </li>
+4303-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4304:                <svg
+4305-                  style="flex-shrink: 0"
+4306-                  viewBox="0 0 24 24"
+4307-                  fill="none"
+4308-                  width="18"
+4309-                  height="18"
+4310-                  stroke="#059669"
+4311-                  stroke-width="2.5"
+4312-                  stroke-linecap="round"
+4313-                  stroke-linejoin="round"
+4314-                >
+--
+4316-                >Employee Time Tracking
+4317-              </li>
+4318-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4319:                <svg
+4320-                  style="flex-shrink: 0"
+4321-                  viewBox="0 0 24 24"
+4322-                  fill="none"
+4323-                  width="18"
+4324-                  height="18"
+4325-                  stroke="#059669"
+4326-                  stroke-width="2.5"
+4327-                  stroke-linecap="round"
+4328-                  stroke-linejoin="round"
+4329-                >
+--
+4331-                >Customer portal
+4332-              </li>
+4333-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4334:                <svg
+4335-                  style="flex-shrink: 0"
+4336-                  viewBox="0 0 24 24"
+4337-                  fill="none"
+4338-                  width="18"
+4339-                  height="18"
+4340-                  stroke="#059669"
+4341-                  stroke-width="2.5"
+4342-                  stroke-linecap="round"
+4343-                  stroke-linejoin="round"
+4344-                >
+--
+4368-              "
+4369-            >
+4370-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4371:                <svg
+4372-                  style="flex-shrink: 0"
+4373-                  viewBox="0 0 24 24"
+4374-                  fill="none"
+4375-                  width="18"
+4376-                  height="18"
+4377-                  stroke="#4f46e5"
+4378-                  stroke-width="2.5"
+4379-                  stroke-linecap="round"
+4380-                  stroke-linejoin="round"
+4381-                >
+--
+4383-                >GPS/Time history for teams
+4384-              </li>
+4385-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4386:                <svg
+4387-                  style="flex-shrink: 0"
+4388-                  viewBox="0 0 24 24"
+4389-                  fill="none"
+4390-                  width="18"
+4391-                  height="18"
+4392-                  stroke="#4f46e5"
+4393-                  stroke-width="2.5"
+4394-                  stroke-linecap="round"
+4395-                  stroke-linejoin="round"
+4396-                >
+--
+4398-                >Equipment & Supplies tracking
+4399-              </li>
+4400-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4401:                <svg
+4402-                  style="flex-shrink: 0"
+4403-                  viewBox="0 0 24 24"
+4404-                  fill="none"
+4405-                  width="18"
+4406-                  height="18"
+4407-                  stroke="#4f46e5"
+4408-                  stroke-width="2.5"
+4409-                  stroke-linecap="round"
+4410-                  stroke-linejoin="round"
+4411-                >
+--
+4436-              "
+4437-            >
+4438-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4439:                <svg
+4440-                  style="flex-shrink: 0"
+4441-                  viewBox="0 0 24 24"
+4442-                  fill="none"
+4443-                  width="18"
+4444-                  height="18"
+4445-                  stroke="#2563eb"
+4446-                  stroke-width="2.5"
+4447-                  stroke-linecap="round"
+4448-                  stroke-linejoin="round"
+4449-                >
+--
+4451-                ><strong>$5/mo</strong>&nbsp; Extra user
+4452-              </li>
+4453-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4454:                <svg
+4455-                  style="flex-shrink: 0"
+4456-                  viewBox="0 0 24 24"
+4457-                  fill="none"
+4458-                  width="18"
+4459-                  height="18"
+4460-                  stroke="#2563eb"
+4461-                  stroke-width="2.5"
+4462-                  stroke-linecap="round"
+4463-                  stroke-linejoin="round"
+4464-                >
+--
+4466-                ><strong>$5/mo</strong>&nbsp; 300 SMS credits
+4467-              </li>
+4468-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4469:                <svg
+4470-                  style="flex-shrink: 0"
+4471-                  viewBox="0 0 24 24"
+4472-                  fill="none"
+4473-                  width="18"
+4474-                  height="18"
+4475-                  stroke="#2563eb"
+4476-                  stroke-width="2.5"
+4477-                  stroke-linecap="round"
+4478-                  stroke-linejoin="round"
+4479-                >
+--
+4481-                ><strong>$5/mo</strong>&nbsp; 1,000 email credits
+4482-              </li>
+4483-              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+4484:                <svg
+4485-                  style="flex-shrink: 0"
+4486-                  viewBox="0 0 24 24"
+4487-                  fill="none"
+4488-                  width="18"
+4489-                  height="18"
+4490-                  stroke="#2563eb"
+4491-                  stroke-width="2.5"
+4492-                  stroke-linecap="round"
+4493-                  stroke-linejoin="round"
+4494-                >
+--
+4660-          <div class="faq-item">
+4661-            <button class="faq-toggle" aria-expanded="false">
+4662-              <span class="faq-question">Is ServTrax a CRM?</span>
+4663:              <svg
+4664-                class="faq-chevron"
+4665-                xmlns="http://www.w3.org/2000/svg"
+4666-                width="20"
+4667-                height="20"
+4668-                fill="none"
+4669-                stroke="currentColor"
+4670-                stroke-width="2"
+4671-                stroke-linecap="round"
+4672-                stroke-linejoin="round"
+4673-              >
+--
+4687-              <span class="faq-question"
+4688-                >Does AI send messages automatically?</span
+4689-              >
+4690:              <svg
+4691-                class="faq-chevron"
+4692-                xmlns="http://www.w3.org/2000/svg"
+4693-                width="20"
+4694-                height="20"
+4695-                fill="none"
+4696-                stroke="currentColor"
+4697-                stroke-width="2"
+4698-                stroke-linecap="round"
+4699-                stroke-linejoin="round"
+4700-              >
+--
+4714-                >Do extra users get their own SMS, email, storage, or AI
+4715-                limits?</span
+4716-              >
+4717:              <svg
+4718-                class="faq-chevron"
+4719-                xmlns="http://www.w3.org/2000/svg"
+4720-                width="20"
+4721-                height="20"
+4722-                fill="none"
+4723-                stroke="currentColor"
+4724-                stroke-width="2"
+4725-                stroke-linecap="round"
+4726-                stroke-linejoin="round"
+4727-              >
+--
+4741-              <span class="faq-question"
+4742-                >Can one text use more than one SMS credit?</span
+4743-              >
+4744:              <svg
+4745-                class="faq-chevron"
+4746-                xmlns="http://www.w3.org/2000/svg"
+4747-                width="20"
+4748-                height="20"
+4749-                fill="none"
+4750-                stroke="currentColor"
+4751-                stroke-width="2"
+4752-                stroke-linecap="round"
+4753-                stroke-linejoin="round"
+4754-              >
+--
+4768-              <span class="faq-question"
+4769-                >Can customers see internal notes?</span
+4770-              >
+4771:              <svg
+4772-                class="faq-chevron"
+4773-                xmlns="http://www.w3.org/2000/svg"
+4774-                width="20"
+4775-                height="20"
+4776-                fill="none"
+4777-                stroke="currentColor"
+4778-                stroke-width="2"
+4779-                stroke-linecap="round"
+4780-                stroke-linejoin="round"
+4781-              >
+--
+4792-          <div class="faq-item">
+4793-            <button class="faq-toggle" aria-expanded="false">
+4794-              <span class="faq-question">Is it mobile friendly?</span>
+4795:              <svg
+4796-                class="faq-chevron"
+4797-                xmlns="http://www.w3.org/2000/svg"
+4798-                width="20"
+4799-                height="20"
+4800-                fill="none"
+4801-                stroke="currentColor"
+4802-                stroke-width="2"
+4803-                stroke-linecap="round"
+4804-                stroke-linejoin="round"
+4805-              >
+--
+4816-          <div class="faq-item">
+4817-            <button class="faq-toggle" aria-expanded="false">
+4818-              <span class="faq-question">Who is ServTrax for?</span>
+4819:              <svg
+4820-                class="faq-chevron"
+4821-                xmlns="http://www.w3.org/2000/svg"
+4822-                width="20"
+4823-                height="20"
+4824-                fill="none"
+4825-                stroke="currentColor"
+4826-                stroke-width="2"
+4827-                stroke-linecap="round"
+4828-                stroke-linejoin="round"
+4829-              >
+--
+4842-              <span class="faq-question"
+4843-                >What are the payment processing fees?</span
+4844-              >
+4845:              <svg
+4846-                class="faq-chevron"
+4847-                xmlns="http://www.w3.org/2000/svg"
+4848-                width="20"
+4849-                height="20"
+4850-                fill="none"
+4851-                stroke="currentColor"
+4852-                stroke-width="2"
+4853-                stroke-linecap="round"
+4854-                stroke-linejoin="round"
+4855-              >
+--
+4867-          <div class="faq-item">
+4868-            <button class="faq-toggle" aria-expanded="false">
+4869-              <span class="faq-question">Can I manually record payments?</span>
+4870:              <svg
+4871-                class="faq-chevron"
+4872-                xmlns="http://www.w3.org/2000/svg"
+4873-                width="20"
+4874-                height="20"
+4875-                fill="none"
+4876-                stroke="currentColor"
+4877-                stroke-width="2"
+4878-                stroke-linecap="round"
+4879-                stroke-linejoin="round"
+4880-              >
+--
+4898-        <div class="grid footer-grid pb-4 border-bottom border-gray">
+4899-          <div class="footer-brand">
+4900-            <a href="#" class="logo text-white align-center flex gap-2">
+4901:              <svg
+4902-                xmlns="http://www.w3.org/2000/svg"
+4903-                width="24"
+4904-                height="24"
+4905-                viewBox="0 0 24 24"
+4906-                fill="none"
+4907-                class="logo-icon"
+4908-              >
+4909-                <path
+4910-                  d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+4911-                  stroke="#ffffff"
+--
+5041-    >
+5042-
+5043-    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+5044:      <svg
+5045-        xmlns="http://www.w3.org/2000/svg"
+5046-        width="24"
+5047-        height="24"
+5048-        viewBox="0 0 24 24"
+5049-        fill="none"
+5050-        stroke="currentColor"
+5051-        stroke-width="2"
+5052-        stroke-linecap="round"
+5053-        stroke-linejoin="round"
+5054-      >

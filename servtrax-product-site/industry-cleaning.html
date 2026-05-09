@@ -1,0 +1,5085 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>ServTrax for Cleaning Services</title>
+    <meta
+      name="description"
+      content="Manage recurring cleanings, checklists, proof photos, customer notes, and payment-ready updates with ServTrax."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">Success! Your request was saved.</div>
+
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            class="logo-icon"
+          >
+            <path
+              d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+              stroke="#2563EB"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="12" cy="10" r="3" stroke="#2563EB" stroke-width="2.5" />
+            <path
+              d="M8 12l3 3 7-7"
+              stroke="#22c55e"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          ServTrax
+        </a>
+        <nav class="desktop-nav" style="align-items: center">
+          <div
+            class="nav-dropdown"
+            style="
+              height: 100%;
+              display: flex;
+              align-items: center;
+              padding: 1.5rem 0;
+              margin: -1.5rem 0;
+            "
+          >
+            <a
+              href="#"
+              class="nav-dropdown-toggle"
+              style="text-decoration: none; font-weight: 600"
+              >Industries
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline></svg
+            ></a>
+            <div
+              class="nav-dropdown-menu"
+              style="
+                top: 100%;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+                border: 1px solid #e2e8f0;
+                padding: 0;
+              "
+            >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-landscaping.html"
+                >Lawn Care & Landscaping</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-plumbing.html"
+                >Plumbing</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-cleaning.html"
+                >Cleaning Services</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-hvac.html"
+                >HVAC</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-pest.html"
+                >Pest Control</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-pressure-washing.html"
+                >Pressure Washing</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-handyman.html"
+                >Handyman Services</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-contractors.html"
+                >Contractors</a
+              >
+              <a
+                style="
+                  padding: 0.75rem 1.5rem;
+                  text-decoration: none;
+                  display: flex;
+                  align-items: center;
+                  border-bottom: 1px solid #f1f5f9;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+                onmouseover="this.style.background = 'var(--bg-light)'"
+                onmouseout="this.style.background = 'none'"
+                href="industry-equipment-rentals.html"
+                >Equipment Rentals</a
+              >
+            </div>
+          </div>
+          <a href="#workflow" style="text-decoration: none; font-weight: 600"
+            >Workflow</a
+          >
+          <a href="#features" style="text-decoration: none; font-weight: 600"
+            >Features</a
+          >
+          <a
+            href="#ai-dispatcher"
+            style="text-decoration: none; font-weight: 600"
+            >AI Dispatcher</a
+          >
+          <a href="#pricing" style="text-decoration: none; font-weight: 600"
+            >Pricing</a
+          >
+          <a href="#compare" style="text-decoration: none; font-weight: 600"
+            >Compare Plans</a
+          >
+        </nav>
+        <div class="nav-actions" style="display: flex; align-items: center">
+          <a
+            href="#login"
+            class="nav-link"
+            style="margin-right: 1rem; font-weight: 600; color: var(--navy)"
+            >Log In</a
+          >
+          <a href="#cta-form" class="btn btn-primary d-none-mobile"
+            >Start Free</a
+          >
+          <button
+            id="mobile-menu-btn"
+            class="hamburger"
+            aria-label="Toggle Navigation"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <div class="mobile-nav-links">
+        <button
+          id="mobile-industries-btn"
+          class="mobile-nav-title"
+          style="
+            width: 100%;
+            display: flex;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--bg-light);
+            font-size: 1.125rem;
+            justify-content: space-between;
+            align-items: center;
+            border: none;
+            background: none;
+            color: var(--navy);
+            text-align: left;
+            cursor: pointer;
+          "
+        >
+          <span style="font-weight: 600">Industries</span>
+          <svg
+            style="transition: transform 0.2s"
+            id="mobile-industries-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div
+          id="mobile-industries-list"
+          class="hidden"
+          style="
+            flex-direction: column;
+            background: var(--bg-light);
+            border-radius: 8px;
+            padding: 0.5rem 0;
+            margin-top: 0.25rem;
+            gap: 0.25rem;
+          "
+        >
+          <a
+            href="industry-landscaping.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Lawn Care & Landscaping</a
+          >
+          <a
+            href="industry-plumbing.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Plumbing</a
+          >
+          <a
+            href="industry-cleaning.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Cleaning Services</a
+          >
+          <a
+            href="industry-hvac.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >HVAC</a
+          >
+          <a
+            href="industry-pest.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Pest Control</a
+          >
+          <a
+            href="industry-pressure-washing.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Pressure Washing</a
+          >
+          <a
+            href="industry-handyman.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Handyman Services</a
+          >
+          <a
+            href="industry-contractors.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            "
+            >Contractors</a
+          >
+          <a
+            href="industry-equipment-rentals.html"
+            class="mobile-sublink"
+            style="
+              padding: 0.5rem 1.5rem;
+              display: block;
+              color: var(--navy);
+              font-size: 0.95rem;
+              text-decoration: none;
+            "
+            >Equipment Rentals</a
+          >
+        </div>
+
+        <a
+          href="#workflow"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >Workflow</a
+        >
+        <a
+          href="#features"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >Features</a
+        >
+        <a
+          href="#ai-dispatcher"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >AI Dispatcher</a
+        >
+        <a
+          href="#pricing"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >Pricing</a
+        >
+        <a
+          href="#compare"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >Compare Plans</a
+        >
+        <a
+          href="#faq"
+          class="mobile-link"
+          style="font-weight: 600; text-decoration: none; color: var(--navy)"
+          >FAQ</a
+        >
+        <a
+          href="#login"
+          class="mobile-link"
+          style="font-weight: 800; text-decoration: none; color: var(--primary)"
+          >Log In</a
+        >
+        <a
+          href="#cta-form"
+          class="btn btn-primary btn-block mt-3"
+          style="text-align: center"
+          >Start Free</a
+        >
+      </div>
+    </div>
+
+    <section class="hero bg-light">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badges animate-on-scroll">
+            <span
+              class="badge"
+              style="display: inline-flex; align-items: center"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                fill="none"
+                class="lucide-icon"
+                style="margin-right: 0.5rem"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"
+                />
+                <path d="M5 3v4"></path>
+                <path d="M19 17v4"></path>
+                <path d="M3 5h4"></path>
+                <path d="M17 19h4"></path></svg
+              >ServTrax for Cleaning Services</span
+            >
+          </div>
+          <h1 class="hero-title animate-on-scroll delay-100">
+            Manage recurring cleanings,<br />
+            checklists, proof photos, and customer updates.
+          </h1>
+          <p class="hero-subtitle animate-on-scroll delay-200">
+            Most apps help you quote the job. ServTrax helps you finish it,
+            prove it, communicate it, and get paid.
+          </p>
+          <div class="hero-ctas animate-on-scroll delay-300">
+            <a href="#cta-form" class="btn btn-primary">Start Free Today</a>
+            <a href="#workflow" class="btn btn-outline">See How It Works</a>
+          </div>
+          <div
+            class="built-for flex align-center gap-2 animate-on-scroll delay-400"
+          >
+            <svg
+              style="color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            No credit card required
+          </div>
+        </div>
+        <div class="hero-visual animate-on-scroll delay-500">
+          <div class="phone-mockup">
+            <div
+              class="phone-screen"
+              style="
+                background-color: #f4f7fb;
+                display: flex;
+                flex-direction: column;
+                overflow: hidden;
+                position: relative;
+              "
+            >
+              <!-- App Header -->
+              <div
+                class="app-header"
+                style="
+                  background: white;
+                  border-bottom: 1px solid #e2e8f0;
+                  padding: 0.75rem;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  z-index: 20;
+                  flex-shrink: 0;
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#475569"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="3" y1="12" x2="21" y2="12"></line>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <div
+                  style="
+                    font-weight: 800;
+                    font-size: 1rem;
+                    color: #1e293b;
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+                  "
+                >
+                  ServTrax
+                </div>
+                <div style="display: flex; gap: 0.5rem; align-items: center">
+                  <div
+                    style="
+                      width: 24px;
+                      height: 24px;
+                      background: #2563eb;
+                      color: white;
+                      border-radius: 4px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                      font-size: 0.75rem;
+                      font-weight: bold;
+                    "
+                  >
+                    T
+                  </div>
+                </div>
+              </div>
+
+              <div
+                style="
+                  flex-grow: 1;
+                  overflow-y: auto;
+                  overflow-x: hidden;
+                  scroll-behavior: smooth;
+                "
+              >
+                <div style="padding: 1rem 0.75rem">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      align-items: flex-start;
+                      margin-bottom: 1rem;
+                    "
+                  >
+                    <div>
+                      <div
+                        style="
+                          font-size: 0.6rem;
+                          color: #64748b;
+                          font-weight: 700;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Monday, May 4, 2026
+                      </div>
+                      <h3
+                        style="
+                          font-size: 1.25rem;
+                          margin: 0;
+                          font-weight: 800;
+                          color: #0f172a;
+                        "
+                      >
+                        Routes
+                      </h3>
+                      <div style="font-size: 0.7rem; color: #64748b">
+                        Live route builder
+                      </div>
+                    </div>
+                    <button
+                      style="
+                        background: #2563eb;
+                        color: white;
+                        border: none;
+                        border-radius: 999px;
+                        padding: 0.4rem 0.8rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                      "
+                    >
+                      Refresh Day
+                    </button>
+                  </div>
+
+                  <div
+                    style="
+                      background: white;
+                      border-radius: 0.75rem;
+                      overflow: hidden;
+                      border: 1px solid #e2e8f0;
+                      margin-bottom: 1rem;
+                    "
+                  >
+                    <!-- Date Selector -->
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        padding: 0.5rem;
+                        border-bottom: 1px solid #e2e8f0;
+                      "
+                    >
+                      <div
+                        style="
+                          width: 24px;
+                          height: 24px;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          color: #64748b;
+                          font-weight: bold;
+                        "
+                      >
+                        &lt;
+                      </div>
+                      <div
+                        style="
+                          font-size: 0.8rem;
+                          font-weight: 600;
+                          color: #0f172a;
+                          display: flex;
+                          align-items: center;
+                          gap: 0.5rem;
+                        "
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="#2563eb"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <rect
+                            x="3"
+                            y="4"
+                            width="18"
+                            height="18"
+                            rx="2"
+                            ry="2"
+                          ></rect>
+                          <line x1="16" y1="2" x2="16" y2="6"></line>
+                          <line x1="8" y1="2" x2="8" y2="6"></line>
+                          <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        Mon, May 4
+                      </div>
+                      <div
+                        style="
+                          width: 24px;
+                          height: 24px;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                          color: #64748b;
+                          font-weight: bold;
+                        "
+                      >
+                        &gt;
+                      </div>
+                    </div>
+
+                    <div
+                      style="
+                        padding: 0.75rem;
+                        display: flex;
+                        gap: 0.5rem;
+                        align-items: flex-end;
+                      "
+                    >
+                      <div style="flex-grow: 1">
+                        <div
+                          style="
+                            font-size: 0.55rem;
+                            color: #64748b;
+                            font-weight: 700;
+                            margin-bottom: 0.25rem;
+                            text-transform: uppercase;
+                          "
+                        >
+                          Route (Monday - Custom)
+                        </div>
+                        <div
+                          style="
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.5rem;
+                            font-size: 0.8rem;
+                            font-weight: 600;
+                            color: #0f172a;
+                            display: flex;
+                            justify-content: space-between;
+                          "
+                        >
+                          Route (Monday)
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="12"
+                            height="12"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="#64748b"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          >
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                          </svg>
+                        </div>
+                      </div>
+                      <button
+                        style="
+                          background: #2563eb;
+                          color: white;
+                          border: none;
+                          border-radius: 0.5rem;
+                          padding: 0.5rem 1rem;
+                          font-weight: 600;
+                          font-size: 0.8rem;
+                          height: 35px;
+                        "
+                      >
+                        Add
+                      </button>
+                    </div>
+                  </div>
+
+                  <div
+                    style="
+                      display: grid;
+                      grid-template-columns: 1fr 1fr 1fr;
+                      gap: 0.5rem;
+                      margin-bottom: 1rem;
+                    "
+                  >
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.75rem;
+                        padding: 0.75rem;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 0.55rem;
+                          color: #64748b;
+                          font-weight: 700;
+                          margin-bottom: 0.25rem;
+                        "
+                      >
+                        STOPS
+                      </div>
+                      <div
+                        style="
+                          font-size: 1.25rem;
+                          font-weight: 800;
+                          color: #0f172a;
+                        "
+                      >
+                        18
+                      </div>
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.75rem;
+                        padding: 0.75rem;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 0.55rem;
+                          color: #64748b;
+                          font-weight: 700;
+                          margin-bottom: 0.25rem;
+                        "
+                      >
+                        OVERDUE
+                      </div>
+                      <div
+                        style="
+                          font-size: 1.25rem;
+                          font-weight: 800;
+                          color: #0f172a;
+                        "
+                      >
+                        15
+                      </div>
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.75rem;
+                        padding: 0.75rem;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 0.55rem;
+                          color: #64748b;
+                          font-weight: 700;
+                          margin-bottom: 0.25rem;
+                        "
+                      >
+                        DONE
+                      </div>
+                      <div
+                        style="
+                          font-size: 1.25rem;
+                          font-weight: 800;
+                          color: #0f172a;
+                        "
+                      >
+                        1
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Tabs -->
+                  <div
+                    style="
+                      display: flex;
+                      background: white;
+                      border: 1px solid #e2e8f0;
+                      border-radius: 999px;
+                      padding: 2px;
+                      margin-bottom: 1.5rem;
+                    "
+                  >
+                    <div
+                      style="
+                        flex: 1;
+                        text-align: center;
+                        padding: 0.4rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                        color: #64748b;
+                      "
+                    >
+                      List
+                    </div>
+                    <div
+                      style="
+                        flex: 1;
+                        text-align: center;
+                        padding: 0.4rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                        color: #64748b;
+                      "
+                    >
+                      Day Map
+                    </div>
+                    <div
+                      style="
+                        flex: 1;
+                        text-align: center;
+                        padding: 0.4rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                        color: #64748b;
+                      "
+                    >
+                      Calendar
+                    </div>
+                    <div
+                      style="
+                        flex: 1;
+                        text-align: center;
+                        padding: 0.4rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                        color: #2563eb;
+                      "
+                    >
+                      Routes
+                    </div>
+                  </div>
+
+                  <!-- Route Day Details -->
+                  <div
+                    style="
+                      background: white;
+                      border-radius: 1rem;
+                      border: 1px solid #e2e8f0;
+                      padding: 1rem;
+                    "
+                  >
+                    <div
+                      style="
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: flex-start;
+                        margin-bottom: 1rem;
+                      "
+                    >
+                      <div>
+                        <h4
+                          style="
+                            font-size: 0.9rem;
+                            font-weight: 800;
+                            margin: 0;
+                            color: #0f172a;
+                          "
+                        >
+                          Route Day
+                        </h4>
+                        <div style="font-size: 0.7rem; color: #64748b">
+                          Live route run
+                        </div>
+                      </div>
+                      <button
+                        style="
+                          background: #eff6ff;
+                          color: #2563eb;
+                          border: none;
+                          border-radius: 999px;
+                          padding: 0.3rem 0.7rem;
+                          font-size: 0.7rem;
+                          font-weight: 700;
+                        "
+                      >
+                        Optimize
+                      </button>
+                    </div>
+
+                    <!-- Job Card -->
+                    <div
+                      style="
+                        border: 1px solid #f1f5f9;
+                        background: #fafaf9;
+                        border-radius: 0.75rem;
+                        padding: 0.75rem;
+                      "
+                    >
+                      <div
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          align-items: center;
+                          margin-bottom: 0.5rem;
+                        "
+                      >
+                        <div
+                          style="
+                            display: flex;
+                            align-items: center;
+                            gap: 0.5rem;
+                          "
+                        >
+                          <div
+                            style="
+                              width: 24px;
+                              height: 24px;
+                              background: #eff6ff;
+                              color: #2563eb;
+                              border-radius: 50%;
+                              display: flex;
+                              align-items: center;
+                              justify-content: center;
+                              font-size: 0.75rem;
+                              font-weight: 700;
+                            "
+                          >
+                            1
+                          </div>
+                          <div
+                            style="
+                              font-weight: 800;
+                              font-size: 1rem;
+                              color: #0f172a;
+                            "
+                          >
+                            Brent H.
+                          </div>
+                        </div>
+                        <div
+                          style="
+                            background: #fef2f2;
+                            color: #ef4444;
+                            font-size: 0.6rem;
+                            font-weight: 800;
+                            padding: 0.2rem 0.5rem;
+                            border-radius: 999px;
+                          "
+                        >
+                          OVERDUE
+                        </div>
+                      </div>
+
+                      <div
+                        style="
+                          font-size: 0.85rem;
+                          font-weight: 600;
+                          margin-bottom: 0.5rem;
+                          color: #1e293b;
+                        "
+                      >
+                        Lawn Mow &amp; Edge
+                      </div>
+                      <div
+                        style="
+                          font-size: 0.7rem;
+                          color: #64748b;
+                          display: flex;
+                          align-items: flex-start;
+                          gap: 0.3rem;
+                          margin-bottom: 0.75rem;
+                        "
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="12"
+                          height="12"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          style="margin-top: 1px"
+                        >
+                          <path
+                            d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                          ></path>
+                          <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        13320 Fivay Rd, Hudson, FL 34667
+                      </div>
+
+                      <div
+                        style="
+                          display: grid;
+                          grid-template-columns: 1fr 1fr;
+                          gap: 0.5rem;
+                          margin-bottom: 0.75rem;
+                        "
+                      >
+                        <div
+                          style="
+                            background: white;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.5rem;
+                          "
+                        >
+                          <div
+                            style="
+                              font-size: 0.55rem;
+                              color: #ef4444;
+                              font-weight: 700;
+                              margin-bottom: 0.15rem;
+                            "
+                          >
+                            DUE
+                          </div>
+                          <div
+                            style="
+                              font-size: 0.8rem;
+                              font-weight: 800;
+                              color: #ef4444;
+                            "
+                          >
+                            Apr 30
+                          </div>
+                        </div>
+                        <div
+                          style="
+                            background: white;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.5rem;
+                          "
+                        >
+                          <div
+                            style="
+                              font-size: 0.55rem;
+                              color: #64748b;
+                              font-weight: 700;
+                              margin-bottom: 0.15rem;
+                            "
+                          >
+                            PRICE
+                          </div>
+                          <div
+                            style="
+                              font-size: 0.8rem;
+                              font-weight: 800;
+                              color: #0f172a;
+                            "
+                          >
+                            $86
+                          </div>
+                        </div>
+                      </div>
+
+                      <div
+                        style="
+                          display: grid;
+                          grid-template-columns: 1fr 1fr;
+                          gap: 0.5rem;
+                          margin-bottom: 0.5rem;
+                        "
+                      >
+                        <button
+                          style="
+                            background: white;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.5rem;
+                            font-size: 0.75rem;
+                            font-weight: 600;
+                            color: #2563eb;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            gap: 0.3rem;
+                          "
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="12"
+                            height="12"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          >
+                            <path d="M3 11l19-9-9 19-2-8-8-2z"></path>
+                          </svg>
+                          GPS
+                        </button>
+                        <button
+                          style="
+                            background: white;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.5rem;
+                            font-size: 0.75rem;
+                            font-weight: 700;
+                            color: #0f172a;
+                          "
+                        >
+                          Open Job
+                        </button>
+                      </div>
+
+                      <div
+                        style="
+                          display: grid;
+                          grid-template-columns: 1fr 1fr 1fr;
+                          gap: 0.3rem;
+                        "
+                      >
+                        <button
+                          style="
+                            background: #f8fafc;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.4rem;
+                            font-size: 0.65rem;
+                            color: #94a3b8;
+                            font-weight: 600;
+                          "
+                        >
+                          ↑ Earlier
+                        </button>
+                        <button
+                          style="
+                            background: #f8fafc;
+                            border: 1px solid #e2e8f0;
+                            border-radius: 0.5rem;
+                            padding: 0.4rem;
+                            font-size: 0.65rem;
+                            color: #0f172a;
+                            font-weight: 600;
+                          "
+                        >
+                          ↓ Later
+                        </button>
+                        <button
+                          style="
+                            background: #fef2f2;
+                            border: 1px solid #fecaca;
+                            border-radius: 0.5rem;
+                            padding: 0.4rem;
+                            font-size: 0.65rem;
+                            color: #ef4444;
+                            font-weight: 600;
+                          "
+                        >
+                          × Remove
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Divider -->
+                <div
+                  style="height: 8px; background-color: #e2e8f0; width: 100%"
+                ></div>
+
+                <!-- Screenshot 2: Dashboard -->
+                <div style="padding: 1.5rem 0.75rem">
+                  <div
+                    style="
+                      font-size: 0.6rem;
+                      color: #64748b;
+                      font-weight: 700;
+                      text-transform: uppercase;
+                    "
+                  >
+                    Monday, May 4, 2026
+                  </div>
+                  <h3
+                    style="
+                      font-size: 1.25rem;
+                      margin: 0;
+                      font-weight: 800;
+                      color: #0f172a;
+                    "
+                  >
+                    Good afternoon, Thomas.
+                  </h3>
+                  <div
+                    style="
+                      font-size: 0.75rem;
+                      color: #64748b;
+                      margin-top: 0.25rem;
+                      font-weight: 600;
+                    "
+                  >
+                    36 jobs | 9 overdue | $896 confirmed
+                  </div>
+
+                  <div style="margin-top: 1rem; display: flex; gap: 0.5rem">
+                    <button
+                      style="
+                        background: #2563eb;
+                        color: white;
+                        border: none;
+                        border-radius: 999px;
+                        padding: 0.4rem 1rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                      "
+                    >
+                      Quotes
+                    </button>
+                    <button
+                      style="
+                        background: white;
+                        color: #64748b;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 999px;
+                        padding: 0.4rem 1rem;
+                        font-size: 0.7rem;
+                        font-weight: 600;
+                      "
+                    >
+                      Team
+                    </button>
+                  </div>
+
+                  <div
+                    style="
+                      background: #2563eb;
+                      color: white;
+                      border-radius: 1rem;
+                      padding: 1.25rem;
+                      margin-top: 1.5rem;
+                    "
+                  >
+                    <div
+                      style="
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: flex-end;
+                        margin-bottom: 1rem;
+                      "
+                    >
+                      <div>
+                        <div
+                          style="
+                            font-size: 0.6rem;
+                            font-weight: 700;
+                            text-transform: uppercase;
+                            margin-bottom: 0.2rem;
+                            opacity: 0.9;
+                          "
+                        >
+                          Today's Revenue
+                        </div>
+                        <div style="font-size: 2rem; font-weight: 800">
+                          $896
+                        </div>
+                        <div
+                          style="
+                            font-size: 0.7rem;
+                            font-weight: 600;
+                            opacity: 0.9;
+                          "
+                        >
+                          confirmed
+                        </div>
+                      </div>
+                      <div style="text-align: right">
+                        <div
+                          style="
+                            font-size: 0.6rem;
+                            font-weight: 700;
+                            text-transform: uppercase;
+                            margin-bottom: 0.2rem;
+                            opacity: 0.9;
+                          "
+                        >
+                          Unpaid
+                        </div>
+                        <div style="font-size: 1.25rem; font-weight: 800">
+                          $2,254
+                        </div>
+                      </div>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap">
+                      <div
+                        style="
+                          background: rgba(255, 255, 255, 0.2);
+                          padding: 0.25rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.65rem;
+                          font-weight: 700;
+                        "
+                      >
+                        9 overdue
+                      </div>
+                      <div
+                        style="
+                          background: rgba(255, 255, 255, 0.2);
+                          padding: 0.25rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.65rem;
+                          font-weight: 700;
+                        "
+                      >
+                        20 unpaid
+                      </div>
+                      <div
+                        style="
+                          background: rgba(255, 255, 255, 0.2);
+                          padding: 0.25rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.65rem;
+                          font-weight: 700;
+                        "
+                      >
+                        9 done
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      align-items: center;
+                      margin-top: 1.5rem;
+                      margin-bottom: 1rem;
+                    "
+                  >
+                    <h4
+                      style="
+                        font-size: 0.95rem;
+                        font-weight: 800;
+                        margin: 0;
+                        color: #0f172a;
+                      "
+                    >
+                      Priority Work
+                    </h4>
+                    <span
+                      style="
+                        font-size: 0.75rem;
+                        color: #2563eb;
+                        font-weight: 600;
+                      "
+                      >Overdue</span
+                    >
+                  </div>
+
+                  <div
+                    style="
+                      background: white;
+                      border: 1px solid #e2e8f0;
+                      border-radius: 0.75rem;
+                      overflow: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        padding: 0.75rem;
+                        border-bottom: 1px solid #e2e8f0;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <div
+                        style="display: flex; align-items: center; gap: 0.75rem"
+                      >
+                        <div
+                          style="
+                            width: 28px;
+                            height: 28px;
+                            background: #eff6ff;
+                            color: #2563eb;
+                            border-radius: 50%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            font-size: 0.75rem;
+                            font-weight: 800;
+                          "
+                        >
+                          1
+                        </div>
+                        <div>
+                          <div
+                            style="
+                              font-weight: 800;
+                              font-size: 0.9rem;
+                              color: #0f172a;
+                            "
+                          >
+                            Keith Chapin
+                          </div>
+                          <div style="font-size: 0.7rem; color: #64748b">
+                            Spring Cleanup
+                          </div>
+                        </div>
+                      </div>
+                      <div style="text-align: right">
+                        <div
+                          style="
+                            font-weight: 800;
+                            font-size: 0.9rem;
+                            color: #0f172a;
+                          "
+                        >
+                          $220
+                        </div>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="#eab308"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          style="display: inline-block; margin-top: 4px"
+                        >
+                          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                      </div>
+                    </div>
+                    <div
+                      style="
+                        padding: 0.75rem;
+                        border-bottom: 1px solid #e2e8f0;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <div
+                        style="display: flex; align-items: center; gap: 0.75rem"
+                      >
+                        <div
+                          style="
+                            width: 28px;
+                            height: 28px;
+                            background: #eff6ff;
+                            color: #2563eb;
+                            border-radius: 50%;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            font-size: 0.75rem;
+                            font-weight: 800;
+                          "
+                        >
+                          2
+                        </div>
+                        <div>
+                          <div
+                            style="
+                              font-weight: 800;
+                              font-size: 0.9rem;
+                              color: #0f172a;
+                            "
+                          >
+                            Jenna W.
+                          </div>
+                          <div style="font-size: 0.7rem; color: #64748b">
+                            Lawn Mow & Edge
+                          </div>
+                        </div>
+                      </div>
+                      <div style="text-align: right">
+                        <div
+                          style="
+                            font-weight: 800;
+                            font-size: 0.9rem;
+                            color: #0f172a;
+                          "
+                        >
+                          $105
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Divider -->
+                <div
+                  style="height: 8px; background-color: #e2e8f0; width: 100%"
+                ></div>
+
+                <!-- Screenshot 3: Enabled Modules -->
+                <div style="padding: 1.5rem 0.75rem">
+                  <h3
+                    style="
+                      font-size: 1.25rem;
+                      margin: 0;
+                      font-weight: 800;
+                      color: #0f172a;
+                      margin-bottom: 1rem;
+                    "
+                  >
+                    Enabled Modules
+                  </h3>
+                  <div
+                    style="display: flex; flex-direction: column; gap: 0.5rem"
+                  >
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.5rem;
+                        padding: 0.75rem 1rem;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <span
+                        style="
+                          font-weight: 700;
+                          font-size: 0.9rem;
+                          color: #0f172a;
+                        "
+                        >Routes</span
+                      >
+                      <span
+                        style="
+                          background: #ccfbf1;
+                          color: #0f766e;
+                          padding: 0.15rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.6rem;
+                          font-weight: 800;
+                        "
+                        >ON</span
+                      >
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.5rem;
+                        padding: 0.75rem 1rem;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <span
+                        style="
+                          font-weight: 700;
+                          font-size: 0.9rem;
+                          color: #0f172a;
+                        "
+                        >Calendar</span
+                      >
+                      <span
+                        style="
+                          background: #ccfbf1;
+                          color: #0f766e;
+                          padding: 0.15rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.6rem;
+                          font-weight: 800;
+                        "
+                        >ON</span
+                      >
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.5rem;
+                        padding: 0.75rem 1rem;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <span
+                        style="
+                          font-weight: 700;
+                          font-size: 0.9rem;
+                          color: #0f172a;
+                        "
+                        >Recurring Work</span
+                      >
+                      <span
+                        style="
+                          background: #ccfbf1;
+                          color: #0f766e;
+                          padding: 0.15rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.6rem;
+                          font-weight: 800;
+                        "
+                        >ON</span
+                      >
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.5rem;
+                        padding: 0.75rem 1rem;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <span
+                        style="
+                          font-weight: 700;
+                          font-size: 0.9rem;
+                          color: #0f172a;
+                        "
+                        >Invoices</span
+                      >
+                      <span
+                        style="
+                          background: #ccfbf1;
+                          color: #0f766e;
+                          padding: 0.15rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.6rem;
+                          font-weight: 800;
+                        "
+                        >ON</span
+                      >
+                    </div>
+                    <div
+                      style="
+                        background: white;
+                        border: 1px solid #e2e8f0;
+                        border-radius: 0.5rem;
+                        padding: 0.75rem 1rem;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                      "
+                    >
+                      <span
+                        style="
+                          font-weight: 700;
+                          font-size: 0.9rem;
+                          color: #0f172a;
+                        "
+                        >Payments</span
+                      >
+                      <span
+                        style="
+                          background: #ccfbf1;
+                          color: #0f766e;
+                          padding: 0.15rem 0.5rem;
+                          border-radius: 999px;
+                          font-size: 0.6rem;
+                          font-weight: 800;
+                        "
+                        >ON</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Nav -->
+              <div
+                style="
+                  background: white;
+                  border-top: 1px solid #e2e8f0;
+                  z-index: 20;
+                  padding: 0.5rem;
+                  display: flex;
+                  justify-content: space-around;
+                  align-items: center;
+                  flex-shrink: 0;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    color: #94a3b8;
+                    gap: 0.2rem;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                    ></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                  </svg>
+                  <span style="font-size: 0.6rem; font-weight: 600">Home</span>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    color: #94a3b8;
+                    gap: 0.2rem;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="3"
+                      y="4"
+                      width="18"
+                      height="18"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span style="font-size: 0.6rem; font-weight: 600">Jobs</span>
+                </div>
+                <div
+                  style="
+                    width: 48px;
+                    height: 48px;
+                    background: #2563eb;
+                    color: white;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3);
+                    transform: translateY(-15px);
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    color: #94a3b8;
+                    gap: 0.2rem;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <span style="font-size: 0.6rem; font-weight: 600"
+                    >Clients</span
+                  >
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    color: #2563eb;
+                    gap: 0.2rem;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                    ></path>
+                    <path
+                      d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                    ></path>
+                  </svg>
+                  <span style="font-size: 0.6rem; font-weight: 600"
+                    >Routes</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background: var(--bg-light)">
+      <div class="container text-center">
+        <h2 style="margin-bottom: 2rem">
+          How ServTrax Helps Cleaning Services
+        </h2>
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+          "
+        >
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Recurring appointments
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Room/checklist-based jobs
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Before/after proof
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Special instructions
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Lockbox/gate/access notes
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Customer reminders
+            </div>
+          </div>
+
+          <div
+            style="
+              padding: 1rem;
+              border: 1px solid var(--gray-light);
+              border-radius: 8px;
+              background: white;
+              flex: 1;
+              min-width: 200px;
+              text-align: center;
+            "
+          >
+            <svg
+              style="margin: 0 auto 0.5rem; color: var(--primary)"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <div
+              style="font-weight: 600; font-size: 0.95rem; color: var(--navy)"
+            >
+              Payment requests
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2 align-center gap-4">
+          <div>
+            <h2 style="margin-bottom: 1rem">Common Workflows</h2>
+            <p class="text-gray" style="margin-bottom: 2rem; font-size: 1.1rem">
+              Ready for the exact tasks your business handles.
+            </p>
+            <div
+              style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"
+            >
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  1
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Weekly house cleaning
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  2
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Deep cleaning
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  3
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Move-out cleaning
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  4
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Office cleaning
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  5
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Checklist completion
+                </div>
+              </div>
+
+              <div
+                style="
+                  padding: 1rem;
+                  border: 1px solid var(--gray-light);
+                  border-radius: 8px;
+                  background: white;
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 1rem;
+                "
+              >
+                <div
+                  style="
+                    background: var(--bg-light);
+                    color: var(--primary);
+                    font-weight: bold;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+                  "
+                >
+                  6
+                </div>
+                <div
+                  style="font-weight: 500; color: var(--navy); margin-top: 4px"
+                >
+                  Photo proof after service
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            style="
+              background: var(--bg-light);
+              border-radius: 16px;
+              padding: 2rem;
+            "
+          >
+            <h3 style="margin-bottom: 1rem; color: var(--navy)">
+              Proof, Messages & Payments
+            </h3>
+            <p
+              style="
+                font-size: 1.05rem;
+                line-height: 1.6;
+                color: var(--navy);
+                margin-bottom: 1.5rem;
+              "
+            >
+              Protect your business from damage claims and prove quality. Take
+              "after" photos of perfectly clean rooms, log checklist completion,
+              and send clients an update the moment you lock the door, along
+              with their invoice.
+            </p>
+            <a
+              href="#pricing"
+              class="btn btn-primary btn-block"
+              style="text-align: center"
+              >See Pricing</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: #0f172a; color: white">
+      <div class="container">
+        <div class="grid grid-2 align-center gap-4">
+          <div>
+            <div
+              style="
+                display: inline-block;
+                background: rgba(255, 255, 255, 0.1);
+                padding: 0.25rem 0.75rem;
+                border-radius: 999px;
+                font-size: 0.8rem;
+                font-weight: bold;
+                letter-spacing: 1px;
+                margin-bottom: 1rem;
+              "
+            >
+              AI DISPATCHER
+            </div>
+            <h2 style="margin-bottom: 1rem; color: white">
+              Do it all faster with AI.
+            </h2>
+            <p
+              style="
+                opacity: 0.8;
+                font-size: 1.1rem;
+                line-height: 1.6;
+                margin-bottom: 2rem;
+              "
+            >
+              Stop typing. Start doing. The AI Dispatcher helps you manage your
+              daily field tasks effortlessly.
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.05);
+              padding: 2rem;
+              border-radius: 16px;
+              border: 1px solid rgba(255, 255, 255, 0.1);
+            "
+          >
+            <ul style="list-style: none; padding: 0; margin: 0">
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.75rem;
+                  font-size: 1.05rem;
+                  padding-bottom: 0.5rem;
+                "
+              >
+                <svg
+                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                <i>"Assign Sarah to the deep clean at 123 Main St."</i>
+              </li>
+
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.75rem;
+                  font-size: 1.05rem;
+                  padding-bottom: 0.5rem;
+                "
+              >
+                <svg
+                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                <i>"Draft a reminder for tomorrow’s recurring office clean."</i>
+              </li>
+
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.75rem;
+                  font-size: 1.05rem;
+                  padding-bottom: 0.5rem;
+                "
+              >
+                <svg
+                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                <i>"Find move-out cleaning jobs missing checklist proof."</i>
+              </li>
+
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.75rem;
+                  font-size: 1.05rem;
+                  padding-bottom: 0.5rem;
+                "
+              >
+                <svg
+                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                <i>"Move the entire Thursday cleaning route to Wednesday."</i>
+              </li>
+
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.75rem;
+                  font-size: 1.05rem;
+                  padding-bottom: 0.5rem;
+                "
+              >
+                <svg
+                  style="color: var(--primary); flex-shrink: 0; margin-top: 2px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                <i>"Create a post-construction deep clean job for Friday."</i>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-light" id="pricing">
+      <div class="container pricing-section-container">
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            gap: 2rem;
+          "
+        >
+          <div
+            class="section-header"
+            style="
+              max-width: none;
+              text-align: left;
+              margin: 0;
+              flex: 1;
+              min-width: 300px;
+            "
+          >
+            <h2
+              style="font-size: 2.5rem; margin-bottom: 0.5rem; line-height: 1.2"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                class="text-primary"
+                style="
+                  display: inline-block;
+                  vertical-align: middle;
+                  margin-right: 0.5rem;
+                  margin-top: -0.25rem;
+                "
+              >
+                <path
+                  d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+                />
+              </svg>
+              <span class="text-navy">ServTrax</span
+              ><span class="text-primary">.</span>
+              Powerful AI. Simple Pricing.
+            </h2>
+            <p
+              class="subheadline text-navy"
+              style="
+                font-size: 1.1rem;
+                text-transform: uppercase;
+                font-weight: 600;
+                letter-spacing: 1px;
+                margin-bottom: 0.25rem;
+              "
+            >
+              BUILT BY SERVICE PROS.
+            </p>
+          </div>
+
+          <div
+            class="pricing-intro-badge"
+            style="
+              position: static;
+              margin-bottom: 0;
+              text-align: left;
+              flex-shrink: 0;
+            "
+          >
+            <h4 style="justify-content: flex-start">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" />
+                <path
+                  d="M7 3.34V5a3 3 0 0 0 3 3v0a2 2 0 0 1 2 2v0c0 1.1.9 2 2 2v0a2 2 0 0 0 2-2v0c0-1.1.9-2 2-2h1.66"
+                />
+                <path d="M11 21.95V18a2 2 0 0 0-2-2v0a2 2 0 0 1-2-2v-1.66" />
+                <circle cx="12" cy="12" r="10" />
+              </svg>
+              INTRODUCTORY PRICING
+            </h4>
+            Lock in these low rates.<br />
+            Prices will increase to:<br />
+            $14.99 | $24.99 | $39.99<br />
+            at the end of the introductory period.
+          </div>
+        </div>
+        <p class="text-gray">
+          Starter includes AI Dispatcher for simple daily actions like moving
+          jobs, adjusting routes, and drafting one-customer messages. Growth and
+          Business unlock larger requests, smarter summaries, bulk-safe
+          workflows, and deeper communication automation.<br />
+          <a
+            href="#compare"
+            style="
+              display: inline-block;
+              margin-top: 0.5rem;
+              font-weight: 500;
+              font-size: 0.95rem;
+            "
+            >Jump to Full Feature Comparison &darr;</a
+          >
+        </p>
+
+        <div class="grid pricing-grid">
+          <!-- 1. FREE -->
+          <div class="pricing-card">
+            <div class="plan-header free">FREE</div>
+            <div class="pricing-card-inner">
+              <div class="plan-price-wrap">
+                <div class="plan-price free">$0 <span>/month</span></div>
+                <div
+                  class="plan-subtitle mt-1"
+                  style="
+                    font-size: 0.9rem;
+                    line-height: 1.3;
+                    color: var(--navy);
+                    font-weight: 500;
+                  "
+                >
+                  Track real jobs. Capture proof. Send proof links. Start
+                  free.<br /><span
+                    style="
+                      font-weight: normal;
+                      color: var(--gray);
+                      display: block;
+                      margin-top: 4px;
+                    "
+                    >Start proving work and getting paid without changing how
+                    you run your business.</span
+                  >
+                </div>
+              </div>
+
+              <div
+                class="ai-badge"
+                style="
+                  background: var(--bg-light);
+                  color: var(--navy);
+                  border: 1px dashed var(--gray-light);
+                "
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                AI TRIAL ONLY
+              </div>
+
+              <div class="plan-limits">
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  1 user
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  50 customers
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                  100 active jobs
+                </div>
+              </div>
+
+              <ul class="plan-features">
+                <li>Calendar jobs & quotes</li>
+                <li>Customers & services</li>
+                <li>Job notes & photos</li>
+                <li>Shareable proof links</li>
+                <li>Basic payment requests</li>
+              </ul>
+
+              <div class="plan-footer-boxes">
+                <div class="plan-footer-box text-gray">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  <div>
+                    IMAGE STORAGE<br /><span style="font-weight: 400"
+                      >200 images</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a href="#cta-form" class="btn btn-outline btn-block mt-auto"
+                >Get Started Free</a
+              >
+            </div>
+          </div>
+
+          <!-- 2. STARTER -->
+          <div class="pricing-card">
+            <div class="plan-header starter">STARTER</div>
+            <div class="pricing-card-inner">
+              <div class="plan-price-wrap">
+                <div class="plan-price-strike">$14.99</div>
+                <div class="plan-price">$9.99 <span>/month</span></div>
+              </div>
+              <div
+                class="plan-subtitle mt-3 mb-2"
+                style="
+                  font-size: 0.9rem;
+                  line-height: 1.3;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+              >
+                Routes, job flows, proof, payments, and simple AI help for daily
+                field work.
+              </div>
+
+              <div class="ai-badge">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                AI DISPATCHER INCLUDED
+              </div>
+
+              <div class="plan-limits">
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  1 user
+                  <span
+                    style="
+                      font-size: 0.75rem;
+                      color: var(--gray);
+                      margin-left: 0.25rem;
+                    "
+                    >(+$5/user)</span
+                  >
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10 8.5C10 7.12 11.12 6 12.5 6S15 7.12 15 8.5s-1.12 2.5-2.5 2.5S10 9.88 10 8.5z"
+                    />
+                    <path d="M6 15c0-1.66 2.69-3 6-3s6 1.34 6 3" />
+                  </svg>
+                  Unlimited customers
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="var(--primary)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                  Unlimited active jobs
+                </div>
+              </div>
+
+              <p
+                class="plan-subtitle"
+                style="
+                  text-align: left;
+                  margin-bottom: 0.5rem;
+                  color: var(--primary);
+                  font-weight: 500;
+                "
+              >
+                Everything in Free, plus:
+              </p>
+              <ul class="plan-features">
+                <li><strong>Everyday system changes</strong> (AI)</li>
+                <li>All job workflows (routes, projects, rentals)</li>
+                <li>Smart Job Insert & GPS Check-ins</li>
+                <li>Smart messaging templates</li>
+                <li>Payment tracking</li>
+              </ul>
+
+              <div class="plan-footer-boxes">
+                <div
+                  class="plan-footer-box text-primary"
+                  style="border-color: #bfdbfe; background: #eff6ff"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  <div>
+                    IMAGE STORAGE<br /><span style="font-weight: 400"
+                      >500 images</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box text-primary"
+                  style="border-color: #bfdbfe; background: #eff6ff"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <div>
+                    EMAIL CREDITS<br /><span style="font-weight: 400"
+                      >500 per month</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box text-primary"
+                  style="border-color: #bfdbfe; background: #eff6ff"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                    ></path>
+                  </svg>
+                  <div>
+                    SMS CREDITS<br /><span style="font-weight: 400"
+                      >Add-on purchase</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a href="#cta-form" class="btn btn-primary btn-block mt-auto"
+                >Start Starter</a
+              >
+            </div>
+          </div>
+
+          <!-- 3. PRO -->
+          <div class="pricing-card">
+            <div class="plan-header pro">GROWTH</div>
+            <div class="pricing-card-inner">
+              <div class="plan-price-wrap">
+                <div class="plan-price-strike">$24.99</div>
+                <div class="plan-price pro">$19.99 <span>/month</span></div>
+              </div>
+              <div
+                class="plan-subtitle mt-3 mb-2"
+                style="
+                  font-size: 0.9rem;
+                  line-height: 1.3;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+              >
+                Smarter AI, customer portal, email tools, and bigger workflow
+                support.
+              </div>
+
+              <div class="ai-badge pro">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                AI DISPATCHER INCLUDED
+              </div>
+
+              <div class="plan-limits" style="border-color: #d1fae5">
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#059669"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  2 users
+                  <span
+                    style="
+                      font-size: 0.75rem;
+                      opacity: 0.6;
+                      margin-left: 0.25rem;
+                    "
+                    >(+$5/user)</span
+                  >
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#059669"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10 8.5C10 7.12 11.12 6 12.5 6S15 7.12 15 8.5s-1.12 2.5-2.5 2.5S10 9.88 10 8.5z"
+                    />
+                    <path d="M6 15c0-1.66 2.69-3 6-3s6 1.34 6 3" />
+                  </svg>
+                  Unlimited customers
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#059669"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                  Unlimited active jobs
+                </div>
+              </div>
+
+              <p
+                class="plan-subtitle"
+                style="
+                  text-align: left;
+                  margin-bottom: 0.5rem;
+                  color: #059669;
+                  font-weight: 500;
+                "
+              >
+                Everything in Starter, plus:
+              </p>
+              <ul class="plan-features">
+                <li class="pro-feature">
+                  <strong>Larger workflow support</strong> (AI)
+                </li>
+                <li class="pro-feature">Employee Time Tracking</li>
+                <li class="pro-feature">Customer portal</li>
+              </ul>
+
+              <div class="plan-footer-boxes">
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #a7f3d0;
+                    background: #ecfdf5;
+                    color: #059669;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  <div>
+                    IMAGE STORAGE<br /><span style="font-weight: 400"
+                      >1,000 images</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #a7f3d0;
+                    background: #ecfdf5;
+                    color: #059669;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <div>
+                    EMAIL CREDITS<br /><span style="font-weight: 400"
+                      >1,000 per month</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #a7f3d0;
+                    background: #ecfdf5;
+                    color: #059669;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                    ></path>
+                  </svg>
+                  <div>
+                    SMS CREDITS<br /><span style="font-weight: 400"
+                      >250 per month</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="#cta-form"
+                class="btn btn-block mt-auto"
+                style="background: #059669; color: white"
+                >Start Growth</a
+              >
+            </div>
+          </div>
+
+          <!-- 4. PRO PLUS (TEAMS) -->
+          <div class="pricing-card">
+            <div class="plan-header pro-plus">BUSINESS</div>
+            <div class="pricing-card-inner">
+              <div class="plan-price-wrap">
+                <div class="plan-price-strike">$39.99</div>
+                <div class="plan-price pro-plus">
+                  $29.99 <span>/month</span>
+                </div>
+              </div>
+              <div
+                class="plan-subtitle mt-3 mb-2"
+                style="
+                  font-size: 0.9rem;
+                  line-height: 1.3;
+                  color: var(--navy);
+                  font-weight: 500;
+                "
+              >
+                Team-ready operations with SMS, advanced AI, equipment,
+                supplies, branding, and exports.
+              </div>
+
+              <div class="ai-badge pro-plus">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="10" rx="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <path d="M12 7v4" />
+                  <line x1="8" y1="16" x2="8" y2="16" />
+                  <line x1="16" y1="16" x2="16" y2="16" />
+                </svg>
+                AI DISPATCHER INCLUDED
+              </div>
+
+              <div class="plan-limits" style="border-color: #e0e7ff">
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#6366f1"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  4 users
+                  <span
+                    style="
+                      font-size: 0.75rem;
+                      opacity: 0.6;
+                      margin-left: 0.25rem;
+                    "
+                    >(+$5/user)</span
+                  >
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#6366f1"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10 8.5C10 7.12 11.12 6 12.5 6S15 7.12 15 8.5s-1.12 2.5-2.5 2.5S10 9.88 10 8.5z"
+                    />
+                    <path d="M6 15c0-1.66 2.69-3 6-3s6 1.34 6 3" />
+                  </svg>
+                  Unlimited customers
+                </div>
+                <div class="limit-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#6366f1"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                  Unlimited active jobs
+                </div>
+              </div>
+
+              <p
+                class="plan-subtitle"
+                style="
+                  text-align: left;
+                  margin-bottom: 0.5rem;
+                  color: #6366f1;
+                  font-weight: 500;
+                "
+              >
+                Everything in Growth, plus:
+              </p>
+              <ul class="plan-features">
+                <li class="pro-plus-feature">
+                  Teams (GPS/time history)
+                  <svg
+                    style="min-width: 14px; opacity: 0.5"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </li>
+
+                <li class="pro-plus-feature">
+                  Equipment tracking
+                  <svg
+                    style="min-width: 14px; opacity: 0.5"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"
+                    ></path>
+                    <path d="M12 12v9"></path>
+                    <path d="M8 17l4 4 4-4"></path>
+                  </svg>
+                </li>
+                <li class="pro-plus-feature">
+                  API & Exports
+                  <span
+                    style="
+                      font-family: monospace;
+                      opacity: 0.6;
+                      font-weight: bold;
+                      font-size: 10px;
+                    "
+                    >&lt;/&gt;</span
+                  >
+                </li>
+              </ul>
+
+              <div class="plan-footer-boxes">
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #c7d2fe;
+                    background: #eef2ff;
+                    color: #6366f1;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  <div>
+                    IMAGE STORAGE<br /><span style="font-weight: 400"
+                      >2,000 images</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #c7d2fe;
+                    background: #eef2ff;
+                    color: #6366f1;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <div>
+                    EMAIL CREDITS<br /><span style="font-weight: 400"
+                      >2,000 per month</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="plan-footer-box"
+                  style="
+                    border-color: #c7d2fe;
+                    background: #eef2ff;
+                    color: #6366f1;
+                  "
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                    ></path>
+                  </svg>
+                  <div>
+                    SMS CREDITS<br /><span style="font-weight: 400"
+                      >500 per month</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="#cta-form"
+                class="btn btn-block mt-3"
+                style="background: #6366f1; color: white"
+                >Start Business</a
+              >
+            </div>
+          </div>
+
+          <!-- 5. AI DISPATCHER -->
+          <div class="pricing-card dark-plan">
+            <svg
+              style="margin: 0 auto 1rem; display: block; color: #a1a1aa"
+              xmlns="http://www.w3.org/2000/svg"
+              width="48"
+              height="48"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="11" width="18" height="10" rx="2" />
+              <circle cx="12" cy="5" r="2" />
+              <path d="M12 7v4" />
+              <line x1="8" y1="16" x2="8" y2="16" />
+              <line x1="16" y1="16" x2="16" y2="16" />
+            </svg>
+            <h3>AI DISPATCHER</h3>
+            <p>
+              Let AI handle the busy work so you can focus on what matters most.
+            </p>
+
+            <ul class="plan-features mt-2">
+              <li>
+                <div>
+                  <strong
+                    style="
+                      color: white;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.25rem;
+                    "
+                  >
+                    <svg
+                      style="opacity: 0.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    Intelligent Scheduling
+                  </strong>
+                  <span style="font-size: 0.75rem"
+                    >AI suggests the best jobs based on location, time, and
+                    priority.</span
+                  >
+                </div>
+              </li>
+              <li class="mt-3">
+                <div>
+                  <strong
+                    style="
+                      color: white;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.25rem;
+                    "
+                  >
+                    <svg
+                      style="opacity: 0.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Smarter Routing
+                  </strong>
+                  <span style="font-size: 0.75rem"
+                    >Optimized routes mean less drive time and more jobs
+                    done.</span
+                  >
+                </div>
+              </li>
+              <li class="mt-3">
+                <div>
+                  <strong
+                    style="
+                      color: white;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.25rem;
+                    "
+                  >
+                    <svg
+                      style="opacity: 0.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                      ></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                      <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    Auto-Assign Jobs
+                  </strong>
+                  <span style="font-size: 0.75rem"
+                    >The right tech. The right time. The right skills.
+                    Automatically.</span
+                  >
+                </div>
+              </li>
+              <li class="mt-3">
+                <div>
+                  <strong
+                    style="
+                      color: white;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.25rem;
+                    "
+                  >
+                    <svg
+                      style="opacity: 0.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.92-10.44l-5.42 5.42"
+                      ></path>
+                    </svg>
+                    Real-Time Adjustments
+                  </strong>
+                  <span style="font-size: 0.75rem"
+                    >Changes happen. AI adapts and keeps your day on
+                    track.</span
+                  >
+                </div>
+              </li>
+              <li class="mt-3">
+                <div>
+                  <strong
+                    style="
+                      color: white;
+                      display: flex;
+                      align-items: center;
+                      gap: 0.25rem;
+                      color: #818cf8;
+                    "
+                  >
+                    <span
+                      style="
+                        background: rgba(255, 255, 255, 0.1);
+                        padding: 2px 4px;
+                        border-radius: 4px;
+                        font-size: 10px;
+                      "
+                      >AI</span
+                    >
+                    Try AI Dispatcher free on every plan.
+                  </strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card credits-card mt-5">
+          <div class="credits-header flex align-center gap-2 mb-2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="#2563EB"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+            <h3 class="m-0">Simple $5 add-ons when you need more</h3>
+          </div>
+          <p>
+            ServTrax keeps pricing simple. Add more SMS, email, storage, or
+            users in flat $5 increments instead of jumping plans before you're
+            ready.
+            <br />
+            <span
+              style="
+                font-size: 0.85rem;
+                color: var(--gray);
+                display: inline-block;
+                margin-top: 0.5rem;
+              "
+            >
+              Credits are pooled across your business account. AI access is
+              controlled by role permissions. Extra users do not create separate
+              SMS, email, storage, or AI credit pools.
+            </span>
+          </p>
+          <div class="credits-options mt-2 flex gap-2 flex-wrap">
+            <div
+              class="credit-pill badge badge-light"
+              style="
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                flex: 1;
+                min-width: 200px;
+                text-align: center;
+                border: 1px solid var(--gray-light);
+                background: white;
+              "
+            >
+              <div><strong>300 SMS</strong> for $5</div>
+              <div
+                style="
+                  font-size: 0.8rem;
+                  color: var(--gray);
+                  margin-top: 0.25rem;
+                "
+              >
+                For reminders, proof links, payment links, delays, and updates.
+              </div>
+            </div>
+            <div
+              class="credit-pill badge badge-light"
+              style="
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                flex: 1;
+                min-width: 200px;
+                text-align: center;
+                border: 1px solid var(--gray-light);
+                background: white;
+              "
+            >
+              <div><strong>1,000 Emails</strong> for $5</div>
+              <div
+                style="
+                  font-size: 0.8rem;
+                  color: var(--gray);
+                  margin-top: 0.25rem;
+                "
+              >
+                For estimates, invoices, proof links, customer updates, and
+                portal messages.
+              </div>
+            </div>
+            <div
+              class="credit-pill badge badge-light"
+              style="
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                flex: 1;
+                min-width: 200px;
+                text-align: center;
+                border: 1px solid var(--gray-light);
+                background: white;
+              "
+            >
+              <div><strong>+2GB Storage</strong> for $5</div>
+              <div
+                style="
+                  font-size: 0.8rem;
+                  color: var(--gray);
+                  margin-top: 0.25rem;
+                "
+              >
+                For more proof photos, job history, and customer records.
+              </div>
+            </div>
+            <div
+              class="credit-pill badge badge-light"
+              style="
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                flex: 1;
+                min-width: 200px;
+                text-align: center;
+                border: 1px solid var(--gray-light);
+                background: white;
+              "
+            >
+              <div><strong>Extra User</strong> for $5/mo</div>
+              <div
+                style="
+                  font-size: 0.8rem;
+                  color: var(--gray);
+                  margin-top: 0.25rem;
+                "
+              >
+                Add field techs, helpers, office users, or managers.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="container comparison-container">
+        <div class="section-header text-center">
+          <h2>Compare Features</h2>
+          <p class="subheadline">
+            Find the exact workflow features you need to run your business.
+          </p>
+        </div>
+
+        <div
+          class="features-breakdown side-scroll-container side-scroll-large"
+          style="text-align: left; padding-bottom: 2rem"
+        >
+          <div
+            class="card feature-card"
+            style="border-top: 4px solid var(--gray); padding: 1.5rem"
+          >
+            <h3 style="margin-top: 0; font-size: 1.25rem">Core Platform</h3>
+            <p class="text-gray" style="font-size: 0.9rem; margin-bottom: 1rem">
+              Included <strong>free</strong> for all users.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+              "
+            >
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Calendar jobs
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Unlimited Customers & Services
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Photo proof & Links
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Payment request links
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Google Calendar Visibility
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#3b82f6"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline></svg
+                >AI Dispatcher (Trial only)
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="card feature-card"
+            style="border-top: 4px solid #10b981; padding: 1.5rem"
+          >
+            <h3 style="margin-top: 0; font-size: 1.25rem; color: #10b981">
+              Workflow Suite
+            </h3>
+            <p class="text-gray" style="font-size: 0.9rem; margin-bottom: 1rem">
+              Included on <strong>Starter</strong> and above.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 0.75rem;
+                font-size: 0.95rem;
+              "
+            >
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >AI Dispatcher (Simple actions)
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Route jobs
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Appointments
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Work orders
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Checklist jobs
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Projects
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Smart Job Insert
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >GPS Check-Ins
+              </li>
+              <li
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 0.5rem;
+                  grid-column: span 2;
+                "
+              >
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Smart Message Drafts
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="card feature-card"
+            style="border-top: 4px solid #6366f1; padding: 1.5rem"
+          >
+            <h3 style="margin-top: 0; font-size: 1.25rem; color: #6366f1">
+              Client & AI Enhancements
+            </h3>
+            <p class="text-gray" style="font-size: 0.9rem; margin-bottom: 1rem">
+              Included on <strong>Growth</strong> and above.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+              "
+            >
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                ><strong>Full AI Dispatcher</strong> (Large requests &
+                summaries)
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Employee Time Tracking
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Customer portal
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#059669"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >ServGate (Onboarding)
+              </li>
+            </ul>
+
+            <h4
+              style="
+                margin-top: 1.5rem;
+                margin-bottom: 0.5rem;
+                font-size: 1rem;
+                color: #4f46e5;
+              "
+            >
+              Business Plan Adds
+            </h4>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+              "
+            >
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#4f46e5"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >GPS/Time history for teams
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#4f46e5"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Equipment & Supplies tracking
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#4f46e5"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                >Advanced route/list logic
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="card feature-card"
+            style="border-top: 4px solid var(--accent); padding: 1.5rem"
+          >
+            <h3 style="margin-top: 0; font-size: 1.25rem; color: var(--accent)">
+              Flat Upgrades
+            </h3>
+            <p class="text-gray" style="font-size: 0.9rem; margin-bottom: 1rem">
+              Add limits to any paid plan as you grow.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.75rem;
+              "
+            >
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#2563eb"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                ><strong>$5/mo</strong>&nbsp; Extra user
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#2563eb"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                ><strong>$5/mo</strong>&nbsp; 300 SMS credits
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#2563eb"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                ><strong>$5/mo</strong>&nbsp; 1,000 email credits
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.5rem">
+                <svg
+                  style="flex-shrink: 0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="18"
+                  height="18"
+                  stroke="#2563eb"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12"></polyline></svg
+                ><strong>$5/mo</strong>&nbsp; +2GB storage
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="#cta-form" class="btn btn-primary btn-lg">Get Started Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pt-4 pb-4" id="industry-testimonial">
+      <div class="container container-md text-center">
+        <p
+          class="text-gray"
+          style="
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+          "
+        >
+          Loved by Service Professionals
+        </p>
+        <div class="side-scroll-container">
+          <div
+            style="
+              background: var(--bg-light);
+              padding: 1.5rem;
+              border-radius: 8px;
+              border: 1px solid #e2e8f0;
+            "
+          >
+            <div
+              style="color: #f59e0b; margin-bottom: 0.5rem; font-size: 1.25rem"
+            >
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p
+              style="
+                font-size: 0.95rem;
+                font-style: italic;
+                color: var(--navy);
+                line-height: 1.5;
+              "
+            >
+              "We use checklists and proof photos so customers know exactly what
+              was done before we leave. It’s reduced complaints to zero."
+            </p>
+            <div
+              style="margin-top: 1rem; font-weight: bold; color: var(--navy)"
+            >
+              - Sarah L., Owner
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="section cta-strip bg-navy text-white text-center"
+      id="cta-form"
+    >
+      <div class="container container-sm">
+        <h2 class="text-white">Start with proof. Grow into operations.</h2>
+        <p class="mb-4 text-gray-light">
+          ServTrax starts simple enough for one person in the field and grows
+          into routes, teams, portal, payments, and AI-assisted operations.
+        </p>
+
+        <form
+          id="early-access-form"
+          class="card lead-form text-left text-navy bg-white"
+          novalidate
+        >
+          <h3 class="text-navy mb-3 text-center">Request Early Access</h3>
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              class="form-control"
+              placeholder="John Doe"
+            />
+          </div>
+          <div class="form-group mt-2">
+            <label for="businessName">Business Name *</label>
+            <input
+              type="text"
+              id="businessName"
+              name="businessName"
+              required
+              class="form-control"
+              placeholder="Doe Services LLC"
+            />
+          </div>
+          <div class="form-group mt-2">
+            <label for="email">Email Address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              class="form-control"
+              placeholder="john@example.com"
+            />
+          </div>
+          <div class="grid grid-2 gap-2 mt-2">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-control"
+                placeholder="(555) 555-5555"
+              />
+            </div>
+            <div class="form-group">
+              <label for="bizType">Business Type *</label>
+              <select id="bizType" name="bizType" required class="form-control">
+                <option value="">Select industry...</option>
+                <option value="lawn">Lawn Care & Landscaping</option>
+                <option value="plumbing">Plumbing</option>
+                <option value="cleaning">Cleaning Services</option>
+                <option value="hvac">HVAC</option>
+                <option value="pest">Pest Control</option>
+                <option value="pressure_washing">Pressure Washing</option>
+                <option value="handyman">Handyman Services</option>
+                <option value="contractors">Contractors</option>
+                <option value="equipment_rentals">Equipment Rentals</option>
+                <option value="other">Other Field Service</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group mt-2">
+            <label for="planInterest">Plan Interest</label>
+            <select id="planInterest" name="planInterest" class="form-control">
+              <option value="free">Free ($0/mo)</option>
+              <option value="starter">Starter ($9.99/mo)</option>
+              <option value="pro" selected>Pro with AI ($19.99/mo)</option>
+              <option value="pro_plus">Pro Plus ($29.99/mo)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg mt-3">
+            Join Early Access
+          </button>
+          <p class="form-disclaimer mt-2 mb-0 text-center text-gray text-sm">
+            No credit card required.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section bg-light" id="faq">
+      <div class="container container-sm">
+        <div class="section-header text-center">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list mt-4">
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question">Is ServTrax a CRM?</span>
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                No. It is built around field-service operations: jobs, proof,
+                communication, payments, expenses, and routes. It is not bloated
+                with standard enterprise CRM tools.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question"
+                >Does AI send messages automatically?</span
+              >
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                No. The AI Dispatcher can draft and prepare messages, but
+                customer-facing sending should always require your confirmation.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question"
+                >Do extra users get their own SMS, email, storage, or AI
+                limits?</span
+              >
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                No. Extra users are added to your business account. SMS, email,
+                storage, and AI usage stay pooled under the business account and
+                can be controlled with permissions.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question"
+                >Can one text use more than one SMS credit?</span
+              >
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                Yes. Long messages can be split into multiple carrier segments.
+                ServTrax helps keep messages short with proof links, payment
+                links, review links, and SMS preview tools.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question"
+                >Can customers see internal notes?</span
+              >
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                No. Internal notes must stay private. Only customer-visible
+                proof, notes, links, and portal information should be shared.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question">Is it mobile friendly?</span>
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                Yes. The platform is mobile-first for field workers and
+                operators.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question">Who is ServTrax for?</span>
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                Lawn care, landscaping, pressure washing, handyman, cleaning,
+                pool service, contractors, and other small service businesses.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question"
+                >What are the payment processing fees?</span
+              >
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                All plans can accept payments. Processor fees may apply. Some
+                lower plans may include a ServTrax platform fee; higher plans
+                reduce or remove the ServTrax platform fee.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-toggle" aria-expanded="false">
+              <span class="faq-question">Can I manually record payments?</span>
+              <svg
+                class="faq-chevron"
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-content">
+              <p>
+                Yes! All plans let you manually record payments received by
+                cash, check, or external payment methods without incurring any
+                processing fees.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer bg-navy text-white">
+      <div class="container py-5">
+        <div class="grid footer-grid pb-4 border-bottom border-gray">
+          <div class="footer-brand">
+            <a href="#" class="logo text-white align-center flex gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                class="logo-icon"
+              >
+                <path
+                  d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  stroke="#ffffff"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="12"
+                  cy="10"
+                  r="3"
+                  stroke="#ffffff"
+                  stroke-width="2.5"
+                />
+                <path
+                  d="M8 12l3 3 7-7"
+                  stroke="#22c55e"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              ServTrax
+            </a>
+            <p class="mt-2 text-gray-light text-sm">
+              Track. Verify. Get Paid.<br />Home Services. Handled Better.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 class="mb-2">Product</h4>
+            <a
+              href="#features"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Features</a
+            >
+            <a
+              href="#workflow"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Workflow</a
+            >
+            <a
+              href="#ai-dispatcher"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >AI Dispatcher</a
+            >
+            <a
+              href="#pricing"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Pricing</a
+            >
+          </div>
+          <div class="footer-links">
+            <h4 class="mb-2">Industries</h4>
+            <a
+              href="industry-landscaping.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Lawn Care & Landscaping</a
+            >
+            <a
+              href="industry-plumbing.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Plumbing</a
+            >
+            <a
+              href="industry-cleaning.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Cleaning Services</a
+            >
+            <a
+              href="industry-hvac.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >HVAC</a
+            >
+            <a
+              href="industry-pest.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Pest Control</a
+            >
+            <a
+              href="industry-pressure-washing.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Pressure Washing</a
+            >
+            <a
+              href="industry-handyman.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Handyman Services</a
+            >
+            <a
+              href="industry-contractors.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Contractors</a
+            >
+            <a
+              href="industry-equipment-rentals.html"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >Equipment Rentals</a
+            >
+          </div>
+          <div class="footer-links">
+            <h4 class="mb-2">Company</h4>
+            <a
+              href="#faq"
+              class="text-gray-light hover-white d-block mb-1 text-sm"
+              >FAQ</a
+            >
+            <a
+              href="mailto:hello@servtrax.com"
+              class="text-gray-light hover-white d-block text-sm"
+              >hello@servtrax.com</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom pt-4 text-center text-sm text-gray pt-4">
+          <p>&copy; 2026 ServTrax. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="#ai-dispatcher"
+      id="randomBtnAI"
+      class="floating-btn"
+      style="display: none"
+      >AI Dispatcher</a
+    >
+    <a
+      href="#pricing"
+      id="randomBtnPrice"
+      class="floating-btn"
+      style="display: none"
+      >Prices</a
+    >
+
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </a>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
